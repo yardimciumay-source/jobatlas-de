@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T14:50:12.966321+00:00",
-  "total": 162,
+  "updated_at": "2026-11-29T14:50:33.031239+00:00",
+  "total": 159,
   "jobs": [
     {
       "id": "greenhouse-sumup-8745560002",
@@ -73,6 +73,69 @@
       "language": "unknown",
       "url": "https://n26.com/en-eu/careers/positions/8184791?gh_jid=8184791",
       "source": "greenhouse"
+    },
+    {
+      "id": "arbeitnow-data-business-analyst-agrarberatung-berlin-241671",
+      "title": "Data & Business Analyst – Agrarberatung (m/w/d)",
+      "company": "Claudius Wurth Agrarberatung",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/claudius-wurth-agrarberatung/data-business-analyst-agrarberatung-berlin-241671",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-hardware-project-manager-all-genders-munich-bavaria-25778",
+      "title": "Senior Hardware Project Manager (All genders)",
+      "company": "Skdse",
+      "city": "Munich, Bavaria",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-hardware-project-manager-all-genders-munich-bavaria-25778",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-business-analyst-dresden-444853",
+      "title": "Business Analyst (m/w/d)",
+      "company": "pluszwei GmbH",
+      "city": "Dresden",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/pluszwei-gmbh/business-analyst-dresden-444853",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-head-of-consulting-cologne-453936",
+      "title": "Head of Consulting",
+      "company": "SoSafe",
+      "city": "Cologne",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/sosafe/head-of-consulting-cologne-453936",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-strategic-procurement-engineer-munich-26119",
+      "title": "Senior Strategic Procurement Engineer (m/f/d)",
+      "company": "TYTAN Technologies GmbH",
+      "city": "Munich, Bayern, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-strategic-procurement-engineer-munich-26119",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-ki-business-analyst-financial-services-frankfurt-am-main-30448",
+      "title": "KI Business Analyst Financial Services (m/w/d)",
+      "company": "tomoro GmbH",
+      "city": "Frankfurt am Main",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/tomoro-gmbh/ki-business-analyst-financial-services-frankfurt-am-main-30448",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-financial-services-frankfurt-am-main-67579",
+      "title": "Senior-Consultant Financial Services (m/w/d)",
+      "company": "tomoro GmbH",
+      "city": "Frankfurt am Main",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/tomoro-gmbh/senior-consultant-financial-services-frankfurt-am-main-67579",
+      "source": "arbeitnow"
     },
     {
       "id": "arbeitnow-growth-manager-ai-online-marketing-fur-tax-saas-startup-berlin-390188",
@@ -660,6 +723,15 @@
       "source": "arbeitnow"
     },
     {
+      "id": "arbeitnow-projektmanager-mwd-fur-promotions-roadshows-und-events-vollzeit-hamburg-77819",
+      "title": "Projektmanager (m|w|d) für Promotions, Roadshows und Events – Vollzeit",
+      "company": "Agentur für wahre Kommunikation",
+      "city": "Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/agentur-fur-wahre-kommunikation/projektmanager-mwd-fur-promotions-roadshows-und-events-vollzeit-hamburg-77819",
+      "source": "arbeitnow"
+    },
+    {
       "id": "arbeitnow-business-development-manager-financial-services-europe-berlin-335143",
       "title": "Business Development Manager - Financial Services Europe (m/f/d)",
       "company": "Acceleraid",
@@ -858,15 +930,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-senior-business-financial-analyst-all-genders-munchen-356061",
-      "title": "(Senior) Business & Financial Analyst (all genders)",
-      "company": "Foodji GmbH",
-      "city": "München, Bayern, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/senior-business-financial-analyst-all-genders-munchen-356061",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-financial-controller-munich-127033",
       "title": "Financial Controller (w/m/d)",
       "company": "Tangany GmbH",
@@ -903,15 +966,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-senior-buchhalter-waiblingen-162316",
-      "title": "Senior Buchhalter (m/w/x)",
-      "company": "Rotzinger Group",
-      "city": "Waiblingen, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/rotzinger-group/senior-buchhalter-waiblingen-162316",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-senior-incident-response-digital-forensics-consultant-munich-170325",
       "title": "Senior Incident Response & Digital Forensics Consultant (m/w/d)",
       "company": "NVISO",
@@ -936,15 +990,6 @@
       "city": "Berlin",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/dkw-design-klassiker-weissensee-gmbh/hr-buchhaltung-berlin-373048",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-450041",
-      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-      "company": "Kevin Kehr",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-450041",
       "source": "arbeitnow"
     },
     {
@@ -1062,6 +1107,15 @@
       "city": "Bonn",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/haeger-consulting-gmbh/junior-consultant-softwareentwicklung-java-spring-bonn-388821",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-sea-consultant-all-genders-berlin-196277",
+      "title": "(Senior) SEA Consultant (all genders)",
+      "company": "Entity X GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/entity-x-gmbh/senior-sea-consultant-all-genders-berlin-196277",
       "source": "arbeitnow"
     },
     {
@@ -1251,87 +1305,6 @@
       "city": "Berlin",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/telli/business-development-lead-enterprise-dach-berlin-16167",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-finance-controlling-officer-gn-focus-africa-hq-frankfurt-407944",
-      "title": "Senior Finance & Controlling Officer (gn) - Focus Africa",
-      "company": "Zoologisch",
-      "city": "HQ: Frankfurt",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/zoologisch/senior-finance-controlling-officer-gn-focus-africa-hq-frankfurt-407944",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-managerin-strategic-projects-ai-business-development-all-genders-berlin-37202",
-      "title": "Manager:in Strategic Projects – AI & Business Development (all genders)",
-      "company": "tink GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/tink-gmbh/managerin-strategic-projects-ai-business-development-all-genders-berlin-37202",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-red-team-consultant-berlin-439898",
-      "title": "Senior Red Team Consultant (m/f/d)",
-      "company": "SR Security Research Labs - Personio",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/sr-security-research-labs-personio/senior-red-team-consultant-berlin-439898",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-data-ai-consultant-automotive-munchen-416189",
-      "title": "Senior Data & AI Consultant (m/w/d) – Automotive",
-      "company": "Alexander Thamm Gmbh",
-      "city": "München",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/alexander-thamm-gmbh/senior-data-ai-consultant-automotive-munchen-416189",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-business-development-representative-data-ai-consulting-hybrid-munchen-471840",
-      "title": "Business Development Representative - Data & AI Consulting (m/w/d)",
-      "company": "Alexander Thamm Gmbh",
-      "city": "Hybrid (München)",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/alexander-thamm-gmbh/business-development-representative-data-ai-consulting-hybrid-munchen-471840",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-servicenow-employee-workflows-munchen-40245",
-      "title": "Senior Consultant ServiceNow Employee Workflows (m/w/d)",
-      "company": "Exccon",
-      "city": "München",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/exccon/senior-consultant-servicenow-employee-workflows-munchen-40245",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-junior-inhouse-consultant-data-engineering-all-genders-stuttgart-113292",
-      "title": "Junior Inhouse Consultant Data Engineering (all genders)",
-      "company": "Dymatrix",
-      "city": "Stuttgart",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/dymatrix/junior-inhouse-consultant-data-engineering-all-genders-stuttgart-113292",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-werkstudent-im-einkauf-berlin-433596",
-      "title": "Werkstudent (m/w/d) im Einkauf",
-      "company": "DNS:NET Internet Service GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/dnsnet-internet-service-gmbh/werkstudent-im-einkauf-berlin-433596",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-geo-seo-consultant-munich-germany-276314",
-      "title": "Senior GEO/ SEO Consultant",
-      "company": "Digital Loop",
-      "city": "Munich/ Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/digital-loop/senior-geo-seo-consultant-munich-germany-276314",
       "source": "arbeitnow"
     },
     {
