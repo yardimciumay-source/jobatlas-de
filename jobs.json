@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T14:57:38.904258+00:00",
-  "total": 141,
+  "updated_at": "2026-12-07T18:00:35.143726+00:00",
+  "total": 151,
   "jobs": [
     {
       "id": "greenhouse-sumup-8960256002",
@@ -66,6 +66,15 @@
       "source": "greenhouse"
     },
     {
+      "id": "greenhouse-n26-8436991",
+      "title": "Legal Counsel Banking Law & Litigation",
+      "company": "n26",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://n26.com/en-eu/careers/positions/8436991?gh_jid=8436991",
+      "source": "greenhouse"
+    },
+    {
       "id": "greenhouse-n26-7758690",
       "title": "Senior Business Audit Manager",
       "company": "n26",
@@ -91,6 +100,366 @@
       "language": "unknown",
       "url": "https://n26.com/en-eu/careers/positions/8184791?gh_jid=8184791",
       "source": "greenhouse"
+    },
+    {
+      "id": "arbeitnow-werkstudent-controlling-dusseldorf-414795",
+      "title": "Werkstudent (m/w/d) - Controlling",
+      "company": "Bredehorst Clinical Medical Management",
+      "city": "Düsseldorf",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/bredehorst-clinical-medical-management/werkstudent-controlling-dusseldorf-414795",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-social-media-consultant-berlin-177879",
+      "title": "Senior Social Media Consultant (m/w/d)",
+      "company": "Storymachine GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/storymachine-gmbh/senior-social-media-consultant-berlin-177879",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-digital-analytics-consultant-munich-237088",
+      "title": "Digital Analytics Consultant (m/w/d)",
+      "company": "Nayoki Performance GmbH",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/nayoki-performance-gmbh/digital-analytics-consultant-munich-237088",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-werkstudent-controlling-planung-fur-partner-und-portfoliounternehmen-frankfurt-am-main-327830",
+      "title": "Werkstudent (m/w/d) Controlling & Planung (für Partner- und Portfoliounternehmen)",
+      "company": "PAPA OSCAR Ventures",
+      "city": "Frankfurt am Main",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/papa-oscar-ventures/werkstudent-controlling-planung-fur-partner-und-portfoliounternehmen-frankfurt-am-main-327830",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-finops-data-analyst-consultant-munich-498282",
+      "title": "FinOps Data Analyst & Consultant (m/w/d)",
+      "company": "Cortex Reply",
+      "city": "Munich, Berlin, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cortex-reply/finops-data-analyst-consultant-munich-498282",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-munich-investment-strategy-associate-159638",
+      "title": "[Munich] Investment & Strategy Associate",
+      "company": "Dedale Intelligence",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/dedale-intelligence/munich-investment-strategy-associate-159638",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-junior-projektmanager-content-automatisierung-munich-442447",
+      "title": "Junior Projektmanager (m/w/d) Content Automatisierung",
+      "company": "Little Dot Studios Deutschland",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/little-dot-studios-deutschland/junior-projektmanager-content-automatisierung-munich-442447",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-kaufmannische-leitung-buchhaltung-zahlen-die-sinn-stiften-hamburg-442785",
+      "title": "Kaufmännische Leitung & Buchhaltung – Zahlen, die Sinn stiften",
+      "company": "insel e.V.",
+      "city": "Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/insel-ev/kaufmannische-leitung-buchhaltung-zahlen-die-sinn-stiften-hamburg-442785",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-114149",
+      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
+      "company": "Kevin Kehr",
+      "city": "Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-114149",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-business-development-manager-e-commerce-digital-platforms-all-genders-nuremberg-8021",
+      "title": "Business Development Manager – E-Commerce & Digital Platforms (all genders)",
+      "company": "netlogix GmbH & Co. KG",
+      "city": "Nuremberg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/netlogix-gmbh-co-kg/business-development-manager-e-commerce-digital-platforms-all-genders-nuremberg-8021",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-consultant-datenschutz-berlin-128649",
+      "title": "Consultant Datenschutz (m/w/d)",
+      "company": "DSEV Consulting & Akademie GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/dsev-consulting-akademie-gmbh/consultant-datenschutz-berlin-128649",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-relex-key-user-inhouse-consultant-mannheim-247853",
+      "title": "RELEX Key User/Inhouse Consultant (m/w/d)",
+      "company": "LeySelect GmbH",
+      "city": "Mannheim",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/leyselect-gmbh/relex-key-user-inhouse-consultant-mannheim-247853",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-business-warehouse-consultant-miwid-essen-247554",
+      "title": "Senior Business Warehouse Consultant (mIwId)",
+      "company": "LeySelect GmbH",
+      "city": "Essen",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/leyselect-gmbh/senior-business-warehouse-consultant-miwid-essen-247554",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-product-lead-ai-finance-germany-288709",
+      "title": "Product Lead - AI Finance",
+      "company": "Bjak",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/product-lead-ai-finance-germany-288709",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-product-owner-technical-ai-finance-germany-289374",
+      "title": "Product Owner, Technical - AI Finance",
+      "company": "Bjak",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/product-owner-technical-ai-finance-germany-289374",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-product-manager-ai-finance-germany-129985",
+      "title": "Product Manager - AI Finance",
+      "company": "Bjak",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/product-manager-ai-finance-germany-129985",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-product-engineer-ai-finance-germany-248334",
+      "title": "Product Engineer - AI Finance",
+      "company": "Bjak",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/product-engineer-ai-finance-germany-248334",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-strategy-manager-berlin-140010",
+      "title": "(Senior) Strategy Manager (m/w/d)",
+      "company": "gocomo GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-strategy-manager-berlin-140010",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-financial-controller-berlin-336860",
+      "title": "(Senior) Financial Controller (m/w/d)",
+      "company": "gocomo GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-financial-controller-berlin-336860",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-consultant-customer-engagement-manufacturing-ai-cologne-127528",
+      "title": "Consultant Customer Engagement – Manufacturing AI (f/m/d)",
+      "company": "Oniq",
+      "city": "Cologne",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/oniq/consultant-customer-engagement-manufacturing-ai-cologne-127528",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-technischer-projektmanager-digitalisierung-transformation-berlin-72948",
+      "title": "(Senior) Technischer Projektmanager (m/w/d) Digitalisierung & Transformation",
+      "company": "Hirschtec",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/hirschtec/senior-technischer-projektmanager-digitalisierung-transformation-berlin-72948",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-steuer-prufungsassistenz-steuerberater-als-teamleiter-stuttgart-88161",
+      "title": "Senior Steuer- & Prüfungsassistenz/Steuerberater als Teamleiter (m/w/d) Stuttgart",
+      "company": "Hws",
+      "city": "Stuttgart",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/hws/senior-steuer-prufungsassistenz-steuerberater-als-teamleiter-stuttgart-88161",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-strategic-procurement-manager-technischer-experte-batterie-leistungselektronik-berlin-15412",
+      "title": "Senior Strategic Procurement Manager / Technischer Experte Batterie & Leistungselektronik (m/w/d)",
+      "company": "1Komma5Grad",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/senior-strategic-procurement-manager-technischer-experte-batterie-leistungselektronik-berlin-15412",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-strategic-procurement-manager-technical-expert-battery-power-electronics-berlin-94503",
+      "title": "Senior Strategic Procurement Manager / Technical Expert Battery & Power Electronics (m/f/d)",
+      "company": "1Komma5Grad",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/senior-strategic-procurement-manager-technical-expert-battery-power-electronics-berlin-94503",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-strategic-procurement-manager-experte-warmepumpe-klimaanlage-hvac-berlin-322134",
+      "title": "Senior Strategic Procurement Manager / Experte Wärmepumpe / Klimaanlage / HVAC (m/w/d)",
+      "company": "1Komma5Grad",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/senior-strategic-procurement-manager-experte-warmepumpe-klimaanlage-hvac-berlin-322134",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-strategic-procurement-manager-expert-heat-pumps-air-conditioning-hvac-berlin-338448",
+      "title": "Senior Strategic Procurement Manager / Expert Heat Pumps / Air Conditioning / HVAC (m/f/d)",
+      "company": "1Komma5Grad",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/senior-strategic-procurement-manager-expert-heat-pumps-air-conditioning-hvac-berlin-338448",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-praktikantin-business-development-ceo-office-berlin-351008",
+      "title": "Praktikant:in Business Development (m/w/d) - CEO Office",
+      "company": "1Komma5Grad",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/praktikantin-business-development-ceo-office-berlin-351008",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-praktikantin-business-development-ceo-office-hamburg-386706",
+      "title": "Praktikant:in Business Development (m/w/d) - CEO Office",
+      "company": "1Komma5Grad",
+      "city": "Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/praktikantin-business-development-ceo-office-hamburg-386706",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-projektmanager-karlsruhe-295695",
+      "title": "Senior Projektmanager (m/w/d)",
+      "company": "Amiconsult",
+      "city": "Karlsruhe",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/senior-projektmanager-karlsruhe-295695",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-iam-consultant-workforce-identity-access-management-iga-karlsruhe-26661",
+      "title": "Senior IAM Consultant - Workforce Identity & Access Management (IGA) (m/w/d)",
+      "company": "Amiconsult",
+      "city": "Karlsruhe",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/senior-iam-consultant-workforce-identity-access-management-iga-karlsruhe-26661",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-remote-senior-consultant-datenmigration-350448",
+      "title": "(Senior) Consultant Datenmigration (m/w/d)",
+      "company": "Intense Ag",
+      "city": "Würzburg, Köln, Leipzig, Saarbrücken, Remote",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/intense-ag/remote-senior-consultant-datenmigration-350448",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-associate-director-clinical-supply-chain-germany-186026",
+      "title": "Associate Director, Clinical Supply Chain",
+      "company": "Jobgether",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/associate-director-clinical-supply-chain-germany-186026",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-finance-intern-berlin-86289",
+      "title": "Finance Intern",
+      "company": "Lyceum",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/lyceum/finance-intern-berlin-86289",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-accountant-finance-specialist-berlin-143777",
+      "title": "Accountant / Finance Specialist",
+      "company": "Neotaste",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/neotaste/accountant-finance-specialist-berlin-143777",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-remote-werkstudentin-ai-automatisierung-business-development-berlin-142649",
+      "title": "Remote Werkstudent:in AI, Automatisierung & Business Development (m/w/d)",
+      "company": "Turnover Recruitment GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/turnover-recruitment-gmbh/remote-werkstudentin-ai-automatisierung-business-development-berlin-142649",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-project-manager-automotive-hq-berlin-bergmannstr-214bergmannstr-372196",
+      "title": "Senior Project Manager - Automotive (f/m/x)",
+      "company": "Auto1Group",
+      "city": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-project-manager-automotive-hq-berlin-bergmannstr-214bergmannstr-372196",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-people-strategy-operations-manager-hq-berlin-bergmannstr-214bergmannstr-227365",
+      "title": "Senior People Strategy & Operations Manager (m/w/d)",
+      "company": "Auto1Group",
+      "city": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-people-strategy-operations-manager-hq-berlin-bergmannstr-214bergmannstr-227365",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-business-development-manager-hq-berlin-bergmannstr-214bergmannstr-485879",
+      "title": "Senior Business Development Manager (m/w/d)",
+      "company": "Auto1Group",
+      "city": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-business-development-manager-hq-berlin-bergmannstr-214bergmannstr-485879",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-business-development-manager-c2b-retail-de-munchen-moosach-576-sultan-2026hanauer-str-68-194344",
+      "title": "Senior Business Development Manager – C2B & Retail (f/m/x)",
+      "company": "Auto1Group",
+      "city": "DE München-Moosach 576 SULTAN 2026|Hanauer Str. 68",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-business-development-manager-c2b-retail-de-munchen-moosach-576-sultan-2026hanauer-str-68-194344",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-revenue-operations-manager-sales-ops-strategy-berlin-681",
+      "title": "Senior Revenue Operations Manager (m/f/d) - Sales Ops & Strategy",
+      "company": "Voize",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-revenue-operations-manager-sales-ops-strategy-berlin-681",
+      "source": "arbeitnow"
     },
     {
       "id": "arbeitnow-strategy-operations-intern-ops-focus-stresemannstrasse-123-23639",
@@ -885,15 +1254,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-junior-finance-operations-manager-all-genders-munich-177197",
-      "title": "(Junior) Finance Operations Manager (all genders)",
-      "company": "Holidu",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/holidu/junior-finance-operations-manager-all-genders-munich-177197",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-vermogenscontroller-buchhalter-dusseldorf-199675",
       "title": "Vermögenscontroller/-buchhalter (m/w/d)",
       "company": "KSP Stübben & Partner mbB",
@@ -999,276 +1359,6 @@
       "city": "Berlin",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/tacticx-consulting-gmbh/consultant-informationssicherheit-berlin-493219",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-project-business-development-manager-automotive-composites-munich-187580",
-      "title": "Senior Project & Business Development Manager Automotive Composites (m/w/d)",
-      "company": "Forward Engineering GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/forward-engineering-gmbh/senior-project-business-development-manager-automotive-composites-munich-187580",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-business-development-manager-zentral-norddeutschland-dusseldorf-483780",
-      "title": "Business Development Manager - Nordhälfte Deutschlands (m/w/d)",
-      "company": "Surplex GmbH",
-      "city": "Düsseldorf",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/surplex-gmbh/business-development-manager-zentral-norddeutschland-dusseldorf-483780",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-media-consultant-multichannel-advertising-hamburg-457529",
-      "title": "Senior Media Consultant (m/w/d) – Multichannel Advertising",
-      "company": "PrimeUp GmbH",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/primeup-gmbh/senior-media-consultant-multichannel-advertising-hamburg-457529",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-finance-office-assistant-cologne-384388",
-      "title": "Finance & Office Assistant (m/w/d)",
-      "company": "empower GmbH",
-      "city": "Cologne",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/empower-gmbh/finance-office-assistant-cologne-384388",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-business-analyst-requirements-engineer-berlin-308978",
-      "title": "Senior Business Analyst / Requirements Engineer (m/w/d)",
-      "company": "Auralis Group",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/auralis-group/senior-business-analyst-requirements-engineer-berlin-308978",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-pre-sales-solution-architect-digital-media-supply-chain-hamburg-128943",
-      "title": "Senior Solution Architect — Digital Media Supply Chain & Broadcast (m/w/d)",
-      "company": "Qvest Group GmbH",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/qvest-group-gmbh/senior-pre-sales-solution-architect-digital-media-supply-chain-hamburg-128943",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-accountant-berlin-182171",
-      "title": "Senior Accountant (f/m/d)",
-      "company": "Focused",
-      "city": "Berlin, DE",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-accountant-berlin-182171",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-sap-analytics-ai-consultant-berlin-257730",
-      "title": "Senior SAP Analytics & AI Consultant (m/w/d)",
-      "company": "promantis GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/promantis-gmbh/senior-sap-analytics-ai-consultant-berlin-257730",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-sap-is-u-s-4-utilities-consultant-remlingen-282451",
-      "title": "SAP IS-U / S/4 Utilities Consultant (m/w/d)",
-      "company": "promantis GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/promantis-gmbh/sap-is-u-s-4-utilities-consultant-remlingen-282451",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-bim-manager-consultant-projektmanager-fur-hochwertige-bauprojekte-dusseldorf-270524",
-      "title": "BIM-Manager / -Consultant / Projektmanager (w/m/d) für hochwertige Bauprojekte",
-      "company": "MANAGEMENT mobil Personalberatung",
-      "city": "Düsseldorf",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/management-mobil-personalberatung/bim-manager-consultant-projektmanager-fur-hochwertige-bauprojekte-dusseldorf-270524",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-projektmanager-w-m-d-hochwertige-bauprojekte-dusseldorf-437753",
-      "title": "Senior-Projektmanager (w / m / d) hochwertige Bauprojekte",
-      "company": "MANAGEMENT mobil Personalberatung",
-      "city": "Düsseldorf",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/management-mobil-personalberatung/senior-projektmanager-w-m-d-hochwertige-bauprojekte-dusseldorf-437753",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-sap-functional-solution-architect-cologne-457264",
-      "title": "SAP BTP Technical Architect/ Consultant ( German speaking)",
-      "company": "Kryptos Technologies limited",
-      "city": "Cologne",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/kryptos-technologies-limited/sap-functional-solution-architect-cologne-457264",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-seo-geo-consultant-managerin-all-genders-welcome-berlin-20056",
-      "title": "Senior SEO/GEO Consultant/ Manager:in – all genders welcome",
-      "company": "Claneo GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/claneo-gmbh/senior-seo-geo-consultant-managerin-all-genders-welcome-berlin-20056",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-supply-chain-product-manager-projekteinkauf-munich-84711",
-      "title": "Supply Chain Product Manager (Projekteinkauf) - (m/f/d)",
-      "company": "TYTAN Technologies GmbH",
-      "city": "Munich, Bayern, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/supply-chain-product-manager-projekteinkauf-munich-84711",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-munich-investment-strategy-associate-manager-475973",
-      "title": "[Munich] Investment & Strategy Associate Manager",
-      "company": "Dedale Intelligence",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/dedale-intelligence/munich-investment-strategy-associate-manager-475973",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-munich-investment-strategy-analyst-419899",
-      "title": "[Munich] Investment & Strategy Analyst",
-      "company": "Dedale Intelligence",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/dedale-intelligence/munich-investment-strategy-analyst-419899",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-kaufmannische-leitung-controlling-mainz-259024",
-      "title": "Kaufmännische Leitung & Controlling (m/w/d)",
-      "company": "Medi-Manage Innovation GmbH",
-      "city": "Mainz",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/medi-manage-innovation-gmbh/kaufmannische-leitung-controlling-mainz-259024",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-strategy-lead-berlin-295308",
-      "title": "Senior Strategy Lead (x/f/m)",
-      "company": "Doctolib",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/senior-strategy-lead-berlin-295308",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-werkstudent-in-im-einkauf-materialbeschaffung-munchen-226138",
-      "title": "Werkstudent: in im Einkauf / Materialbeschaffung (m/w/d)",
-      "company": "Technica Engineering GmbH",
-      "city": "München, Bayern, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/technica-engineering-gmbh/werkstudent-in-im-einkauf-materialbeschaffung-munchen-226138",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-project-manager-converged-security-access-control-workforce-management-frankfurt-244992",
-      "title": "Senior Project Manager (m/f/d) – Converged Security, Access Control & Workforce Management",
-      "company": "Primion Technology GmbH",
-      "city": "Frankfurt, Hessen, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/primion-technology-gmbh/senior-project-manager-converged-security-access-control-workforce-management-frankfurt-244992",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-head-of-finance-hamburg-186723",
-      "title": "Head of Finance (m/w/d)",
-      "company": "Reos GmbH",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/reos-gmbh/head-of-finance-hamburg-186723",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-finance-accounting-associate-cologne-163573",
-      "title": "Finance & Accounting Associate (m/w/d)",
-      "company": "AzureAgency GmbH",
-      "city": "Cologne",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/azureagency-gmbh/finance-accounting-associate-cologne-163573",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-business-development-managerin-b2b-weiterbildung-ki-fur-unternehmen-berlin-228036",
-      "title": "Business Development Manager:in B2B (m/w/d) – Weiterbildung & KI für Unternehmen",
-      "company": "DataSmart Point GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/datasmart-point-gmbh/business-development-managerin-b2b-weiterbildung-ki-fur-unternehmen-berlin-228036",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-specialist-ai-strategy-transformation-berlin-372332",
-      "title": "Senior Specialist AI Strategy & Transformation (w/m/d)",
-      "company": "Stackfuel",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-specialist-ai-strategy-transformation-berlin-372332",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-mandatory-internship-business-strategy-investor-relations-berlin-8579",
-      "title": "Mandatory Internship: Business Strategy & Investor Relations (m/f/d)",
-      "company": "ecopals",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecopals/mandatory-internship-business-strategy-investor-relations-berlin-8579",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-consultant-fur-datenbasierte-bauprozessoptimierung-munich-172527",
-      "title": "Consultant (m/w/d) für datenbasierte Bauprozessoptimierung",
-      "company": "oculai",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/oculai/consultant-fur-datenbasierte-bauprozessoptimierung-munich-172527",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-werkstudent-praktikant-consulting-schwerpunkte-hr-transformation-und-public-sector-frankfurt-am-main-203242",
-      "title": "Werkstudent / Praktikant Consulting Schwerpunkte HR-Transformation und Public Sector (m/w/d)",
-      "company": "ConMendo GmbH",
-      "city": "Frankfurt am Main",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/conmendo-gmbh/werkstudent-praktikant-consulting-schwerpunkte-hr-transformation-und-public-sector-frankfurt-am-main-203242",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-finance-operations-manager-hamburg-203195",
-      "title": "Finance & Operations Manager (f/m/d)",
-      "company": "Greenfield Capital Management GmbH",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/greenfield-capital-management-gmbh/finance-operations-manager-hamburg-203195",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-manager-consulting-energiewirtschaft-cologne-258662",
-      "title": "Manager * Consulting Energiewirtschaft",
-      "company": "UNITY Consulting & Innovation",
-      "city": "Cologne",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/unity-consulting-innovation/manager-consulting-energiewirtschaft-cologne-258662",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-tax-associate-kanzleiverbund-hamburg-77972",
-      "title": "Tax Associate (m/w/d) Kanzleiverbund",
-      "company": "Nexus Gruppe",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/nexus-gruppe/tax-associate-kanzleiverbund-hamburg-77972",
       "source": "arbeitnow"
     }
   ]
