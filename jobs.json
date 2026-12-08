@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T18:00:35.143726+00:00",
-  "total": 151,
+  "updated_at": "2026-12-08T17:29:55.303081+00:00",
+  "total": 142,
   "jobs": [
     {
       "id": "greenhouse-sumup-8960256002",
@@ -57,12 +57,30 @@
       "source": "greenhouse"
     },
     {
+      "id": "greenhouse-n26-8462206",
+      "title": "Head of Business Internal Audit",
+      "company": "n26",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://n26.com/en-eu/careers/positions/8462206?gh_jid=8462206",
+      "source": "greenhouse"
+    },
+    {
       "id": "greenhouse-n26-8239610",
       "title": "IT Audit Manager / ICT Service Auditor",
       "company": "n26",
       "city": "Berlin",
       "language": "unknown",
       "url": "https://n26.com/en-eu/careers/positions/8239610?gh_jid=8239610",
+      "source": "greenhouse"
+    },
+    {
+      "id": "greenhouse-n26-8420311",
+      "title": "Lead, Technology Strategy & Execution",
+      "company": "n26",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://n26.com/en-eu/careers/positions/8420311?gh_jid=8420311",
       "source": "greenhouse"
     },
     {
@@ -100,6 +118,141 @@
       "language": "unknown",
       "url": "https://n26.com/en-eu/careers/positions/8184791?gh_jid=8184791",
       "source": "greenhouse"
+    },
+    {
+      "id": "arbeitnow-fellowship-consulting-financial-services-data-ai-3-6-months-munchen-bavaria-110512",
+      "title": "Fellowship Consulting - Financial Services / Data & AI (3-6 months) (m/f/d)",
+      "company": "Alaika",
+      "city": "München, Bavaria",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/alaika/fellowship-consulting-financial-services-data-ai-3-6-months-munchen-bavaria-110512",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-microsoft-principle-project-manager-berlin-436251",
+      "title": "Microsoft Principle Project Manager (m/w/d)",
+      "company": "mi.ro Personalvermittlung",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/microsoft-principle-project-manager-berlin-436251",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-werkstudentin-business-development-berlin-423127",
+      "title": "Werkstudent*in Business Development (m/w/d)",
+      "company": "Earthbound GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/earthbound-gmbh/werkstudentin-business-development-berlin-423127",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-project-manager-sap-fully-remote-munich-361882",
+      "title": "Project Manager SAP (m/w/d) - fully remote",
+      "company": "Roadsurfer",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/project-manager-sap-fully-remote-munich-361882",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-head-of-carrier-and-product-management-cyber-insurance-berlin-15565",
+      "title": "Head of Carrier and Product Management - Cyber Insurance",
+      "company": "Eye Security",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/eye-security/head-of-carrier-and-product-management-cyber-insurance-berlin-15565",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-head-of-carrier-and-product-management-cyber-insurance-berlin-443721",
+      "title": "Head of Carrier and Product Management - Cyber Insurance",
+      "company": "Eye Security",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/eye-security/head-of-carrier-and-product-management-cyber-insurance-berlin-443721",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-head-of-accounting-berlin-331203",
+      "title": "Head of Accounting",
+      "company": "Pergolux",
+      "city": "Berlin | Global Team",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/head-of-accounting-berlin-331203",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-technical-project-manager-renewable-energy-heat-pumps-cooling-pv-bess-ev-charging-dusseldorf-476579",
+      "title": "Technical Project Manager – Renewable Energy (Heat Pumps & Cooling, PV, BESS & EV Charging)",
+      "company": "enshift AG",
+      "city": "Düsseldorf",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/enshift-ag/technical-project-manager-renewable-energy-heat-pumps-cooling-pv-bess-ev-charging-dusseldorf-476579",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-operations-manager-capital-markets-fintech-hamburg-388178",
+      "title": "Operations Manager (m/w/d) – Capital Markets FinTech",
+      "company": "DivTax",
+      "city": "Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/divtax/operations-manager-capital-markets-fintech-hamburg-388178",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-projektmanagerin-shopify-agentur-vollzeit-hamburg-478095",
+      "title": "Projektmanager:in Shopify Agentur - Vollzeit (m/w/d)",
+      "company": "apoio GmbH",
+      "city": "Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/apoio-gmbh/projektmanagerin-shopify-agentur-vollzeit-hamburg-478095",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-tech-pmo-project-management-office-heidelberg-230860",
+      "title": "(Senior) Consultant SAP TECH PMO (m/w/d) Project Management Office",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-tech-pmo-project-management-office-heidelberg-230860",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-ariba-heidelberg-15676",
+      "title": "Senior Consultant SAP Ariba (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ariba-heidelberg-15676",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-solutions-consultant-german-speaking-germany-47856",
+      "title": "Solutions Consultant (German-speaking)",
+      "company": "Profound",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/profound/solutions-consultant-german-speaking-germany-47856",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-director-business-development-munich-233863",
+      "title": "Director - Business Development",
+      "company": "Rocket Lab Corporation",
+      "city": "Munich, Bavaria, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/rocket-lab-corporation/director-business-development-munich-233863",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-real-estate-construction-project-manager-germany-gilching-333261",
+      "title": "(Senior) Real Estate & Construction Project Manager Germany (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "city": "Gilching, Bayern, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-real-estate-construction-project-manager-germany-gilching-333261",
+      "source": "arbeitnow"
     },
     {
       "id": "arbeitnow-werkstudent-controlling-dusseldorf-414795",
@@ -525,15 +678,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-senior-business-development-manager-all-genders-munich-256467",
-      "title": "Senior Business Development Manager (all genders)",
-      "company": "Ray Sono GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/ray-sono-gmbh/senior-business-development-manager-all-genders-munich-256467",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-grafikdesigner-mit-schwerpunkt-verpackung-einkauf-hamburg-379838",
       "title": "Grafikdesigner mit Schwerpunkt Verpackung & Einkauf (m/w/d)",
       "company": "Adam & Eve Beautylounge GmbH",
@@ -558,15 +702,6 @@
       "city": "Berlin",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/bridgemaker-gmbh/junior-consultant-praktikum-berlin-169881",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-governance-ict-risk-manager-berlin-213266",
-      "title": "Governance & ICT Risk Manager",
-      "company": "Forteil GmbH - bonify",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/forteil-gmbh-bonify/governance-ict-risk-manager-berlin-213266",
       "source": "arbeitnow"
     },
     {
@@ -957,15 +1092,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-senior-buchhalter-waiblingen-76425",
-      "title": "Senior Buchhalter (m/w/x)",
-      "company": "Rotzinger Group",
-      "city": "Waiblingen, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/rotzinger-group/senior-buchhalter-waiblingen-76425",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-ai-business-development-consultant-hamburg-387020",
       "title": "AI Business Development Consultant (m/w/d)",
       "company": "Aclue GmbH",
@@ -1026,15 +1152,6 @@
       "city": "Berlin",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/enpal/analyst-new-venture-strategy-berlin-106007",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-102287",
-      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-      "company": "Kevin Kehr",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-102287",
       "source": "arbeitnow"
     },
     {
@@ -1161,204 +1278,6 @@
       "city": "Berlin",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/boringlegal-gmbh/ai-online-growth-marketing-manager-fur-tax-saas-startup-berlin-309086",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-freelancer-project-manager-business-analyst-all-genders-berlin-8139",
-      "title": "Freelancer Project Manager / Business Analyst (all genders)",
-      "company": "Vexcash AG",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/vexcash-ag/freelancer-project-manager-business-analyst-all-genders-berlin-8139",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-head-of-finance-all-genders-berlin-230749",
-      "title": "Head of Finance (all genders)",
-      "company": "Vexcash AG",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/vexcash-ag/head-of-finance-all-genders-berlin-230749",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-junior-business-development-manager-hamburg-20335",
-      "title": "Junior Business Development Manager (m/w/d)",
-      "company": "WTE Charkos GmbH",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/wte-charkos-gmbh/junior-business-development-manager-hamburg-20335",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-ai-operations-manager-munich-281348",
-      "title": "AI Operations Manager (m/w/d)",
-      "company": "Cyrus Digital GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/ai-operations-manager-munich-281348",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-ai-product-consultant-munich-377073",
-      "title": "Senior AI Product Consultant (m/w/d)",
-      "company": "qado GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/qado-gmbh/senior-ai-product-consultant-munich-377073",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-sap-in-house-consultant-hcm-gn-gn-munich-382659",
-      "title": "SAP In-House-Consultant HCM (gn) (gn)",
-      "company": "Vality One Recruitment GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/vality-one-recruitment-gmbh/sap-in-house-consultant-hcm-gn-gn-munich-382659",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-sales-consultant-vollzeit-german-speaking-freiburg-344171",
-      "title": "Senior Sales Consultant - Vollzeit (German Speaking)",
-      "company": "Swiss Life Select",
-      "city": "Freiburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/swiss-life-select/senior-sales-consultant-vollzeit-german-speaking-freiburg-344171",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-technical-project-manager-munich-412679",
-      "title": "Technical Project Manager",
-      "company": "Tactiliarobotics",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/tactiliarobotics/technical-project-manager-munich-412679",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-project-manager-subscription-all-genders-berlin-183987",
-      "title": "Project Manager Subscription (all genders)",
-      "company": "Sunday Natural",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/sunday-natural/project-manager-subscription-all-genders-berlin-183987",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-forward-deployed-consultant-munich-161259",
-      "title": "Forward Deployed Consultant",
-      "company": "Monday.com",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/mondaycom/forward-deployed-consultant-munich-161259",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-vermogenscontroller-buchhalter-dusseldorf-199675",
-      "title": "Vermögenscontroller/-buchhalter (m/w/d)",
-      "company": "KSP Stübben & Partner mbB",
-      "city": "Düsseldorf",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/ksp-stubben-partner-mbb/vermogenscontroller-buchhalter-dusseldorf-199675",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-controller-munich-329549",
-      "title": "Controller (m/w/d)",
-      "company": "OPUS ONE Recruitment GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/controller-munich-329549",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-project-manager-munich-bavaria-401977",
-      "title": "Senior Project Manager (m/f/d)",
-      "company": "Agilerobotsse",
-      "city": "Munich, Bavaria",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-project-manager-munich-bavaria-401977",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-enterprise-account-executive-financial-services-cee-munich-389090",
-      "title": "Enterprise Account Executive, Financial Services, CEE",
-      "company": "anthropic",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/anthropic/enterprise-account-executive-financial-services-cee-munich-389090",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-supply-chain-product-manager-projekteinkauf-munich-253120",
-      "title": "Senior Supply Chain Product Manager (Projekteinkauf) - (m/f/d)",
-      "company": "TYTAN Technologies GmbH",
-      "city": "Munich, Bayern, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-supply-chain-product-manager-projekteinkauf-munich-253120",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-process-optimisation-consultant-growth-scale-accounts-munich-176765",
-      "title": "Senior Process Optimisation Consultant - Growth & Scale Accounts",
-      "company": "celonis",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-process-optimisation-consultant-growth-scale-accounts-munich-176765",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-management-technology-consultant-growth-scale-accounts-munich-3162",
-      "title": "Senior Management & Technology Consultant - Growth & Scale Accounts",
-      "company": "celonis",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-management-technology-consultant-growth-scale-accounts-munich-3162",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-presales-consultant-munich-60100",
-      "title": "Senior Presales Consultant",
-      "company": "onetrust",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/onetrust/senior-presales-consultant-munich-60100",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-consulting-intern-munich-345765",
-      "title": "Consulting Intern",
-      "company": "Ark Software GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/ark-software-gmbh/consulting-intern-munich-345765",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-business-development-oaas-manager-berlin-220649",
-      "title": "Business Development (OaaS) Manager (m/f/d)",
-      "company": "Terra One Climate Solutions GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/terra-one-climate-solutions-gmbh/business-development-oaas-manager-berlin-220649",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-transformation-management-frankfurt-am-main-173789",
-      "title": "Senior Consultant (w/m/d) - Transformation Management",
-      "company": "Miebach Consulting GmbH",
-      "city": "Frankfurt am Main, Hessen, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/miebach-consulting-gmbh/senior-consultant-transformation-management-frankfurt-am-main-173789",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-consultant-informationssicherheit-berlin-493219",
-      "title": "Consultant Informationssicherheit (m/w/d)",
-      "company": "tacticx Consulting GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/tacticx-consulting-gmbh/consultant-informationssicherheit-berlin-493219",
       "source": "arbeitnow"
     }
   ]
