@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T22:43:13.470045+00:00",
-  "total": 142,
+  "updated_at": "2026-12-12T21:23:03.111339+00:00",
+  "total": 130,
   "jobs": [
     {
       "id": "greenhouse-sumup-8960256002",
@@ -118,6 +118,69 @@
       "language": "unknown",
       "url": "https://n26.com/en-eu/careers/positions/8200510?gh_jid=8200510",
       "source": "greenhouse"
+    },
+    {
+      "id": "arbeitnow-technical-product-lead-ai-finance-germany-367565",
+      "title": "Technical Product Lead - AI Finance",
+      "company": "Bjak",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/technical-product-lead-ai-finance-germany-367565",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-technical-product-manager-ai-finance-germany-11221",
+      "title": "Technical Product Manager - AI Finance",
+      "company": "Bjak",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/technical-product-manager-ai-finance-germany-11221",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-executive-search-sales-marketing-tech-oder-finance-hamburg-319705",
+      "title": "Senior Consultant Executive Search (m/w/d) - Sales, Marketing, Tech oder Finance",
+      "company": "Kooku",
+      "city": "Hamburg, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/kooku/senior-consultant-executive-search-sales-marketing-tech-oder-finance-hamburg-319705",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-executive-search-sales-marketing-tech-oder-finance-frankfurt-am-main-74292",
+      "title": "Senior Consultant Executive Search (m/w/d) - Sales, Marketing, Tech oder Finance",
+      "company": "Kooku",
+      "city": "Frankfurt am Main, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/kooku/senior-consultant-executive-search-sales-marketing-tech-oder-finance-frankfurt-am-main-74292",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-executive-search-sales-marketing-tech-oder-finance-berlin-302979",
+      "title": "Senior Consultant Executive Search (m/w/d) - Sales, Marketing, Tech oder Finance",
+      "company": "Kooku",
+      "city": "Berlin, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/kooku/senior-consultant-executive-search-sales-marketing-tech-oder-finance-berlin-302979",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-accountant-general-ledger-hamburg-13280",
+      "title": "Senior Accountant General Ledger (f/m/d)",
+      "company": "Clariness",
+      "city": "Hamburg, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/clariness/senior-accountant-general-ledger-hamburg-13280",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-accountant-general-ledger-berlin-423933",
+      "title": "Senior Accountant General Ledger (f/m/d)",
+      "company": "Clariness",
+      "city": "Berlin, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/clariness/senior-accountant-general-ledger-berlin-423933",
+      "source": "arbeitnow"
     },
     {
       "id": "arbeitnow-sap-hcm-consultant-munich-201123",
@@ -966,15 +1029,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-project-manager-sap-fully-remote-munich-361882",
-      "title": "Project Manager SAP (m/w/d) - fully remote",
-      "company": "Roadsurfer",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/project-manager-sap-fully-remote-munich-361882",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-head-of-carrier-and-product-management-cyber-insurance-berlin-15565",
       "title": "Head of Carrier and Product Management - Cyber Insurance",
       "company": "Eye Security",
@@ -999,15 +1053,6 @@
       "city": "Berlin | Global Team",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/pergolux/head-of-accounting-berlin-331203",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-technical-project-manager-renewable-energy-heat-pumps-cooling-pv-bess-ev-charging-dusseldorf-476579",
-      "title": "Technical Project Manager – Renewable Energy (Heat Pumps & Cooling, PV, BESS & EV Charging)",
-      "company": "enshift AG",
-      "city": "Düsseldorf",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/enshift-ag/technical-project-manager-renewable-energy-heat-pumps-cooling-pv-bess-ev-charging-dusseldorf-476579",
       "source": "arbeitnow"
     },
     {
@@ -1125,159 +1170,6 @@
       "city": "Munich",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/nayoki-performance-gmbh/digital-analytics-consultant-munich-237088",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-werkstudent-controlling-planung-fur-partner-und-portfoliounternehmen-frankfurt-am-main-327830",
-      "title": "Werkstudent (m/w/d) Controlling & Planung (für Partner- und Portfoliounternehmen)",
-      "company": "PAPA OSCAR Ventures",
-      "city": "Frankfurt am Main",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/papa-oscar-ventures/werkstudent-controlling-planung-fur-partner-und-portfoliounternehmen-frankfurt-am-main-327830",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-finops-data-analyst-consultant-munich-498282",
-      "title": "FinOps Data Analyst & Consultant (m/w/d)",
-      "company": "Cortex Reply",
-      "city": "Munich, Berlin, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cortex-reply/finops-data-analyst-consultant-munich-498282",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-munich-investment-strategy-associate-159638",
-      "title": "[Munich] Investment & Strategy Associate",
-      "company": "Dedale Intelligence",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/dedale-intelligence/munich-investment-strategy-associate-159638",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-finance-manager-langenfeld-11372",
-      "title": "Finance Manager (m/w/d)",
-      "company": "G&N Gruppe",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/gn-gruppe/finance-manager-langenfeld-11372",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-junior-projektmanager-content-automatisierung-munich-442447",
-      "title": "Junior Projektmanager (m/w/d) Content Automatisierung",
-      "company": "Little Dot Studios Deutschland",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/little-dot-studios-deutschland/junior-projektmanager-content-automatisierung-munich-442447",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-kaufmannische-leitung-buchhaltung-zahlen-die-sinn-stiften-hamburg-442785",
-      "title": "Kaufmännische Leitung & Buchhaltung – Zahlen, die Sinn stiften",
-      "company": "insel e.V.",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/insel-ev/kaufmannische-leitung-buchhaltung-zahlen-die-sinn-stiften-hamburg-442785",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-business-development-manager-e-commerce-digital-platforms-all-genders-nuremberg-8021",
-      "title": "Business Development Manager – E-Commerce & Digital Platforms (all genders)",
-      "company": "netlogix GmbH & Co. KG",
-      "city": "Nuremberg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/netlogix-gmbh-co-kg/business-development-manager-e-commerce-digital-platforms-all-genders-nuremberg-8021",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-consultant-datenschutz-berlin-128649",
-      "title": "Consultant Datenschutz (m/w/d)",
-      "company": "DSEV Consulting & Akademie GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/dsev-consulting-akademie-gmbh/consultant-datenschutz-berlin-128649",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-relex-key-user-inhouse-consultant-mannheim-247853",
-      "title": "RELEX Key User/Inhouse Consultant (m/w/d)",
-      "company": "LeySelect GmbH",
-      "city": "Mannheim",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/leyselect-gmbh/relex-key-user-inhouse-consultant-mannheim-247853",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-business-warehouse-consultant-miwid-essen-247554",
-      "title": "Senior Business Warehouse Consultant (mIwId)",
-      "company": "LeySelect GmbH",
-      "city": "Essen",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/leyselect-gmbh/senior-business-warehouse-consultant-miwid-essen-247554",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-product-lead-ai-finance-germany-288709",
-      "title": "Product Lead - AI Finance",
-      "company": "Bjak",
-      "city": "Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/product-lead-ai-finance-germany-288709",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-product-owner-technical-ai-finance-germany-289374",
-      "title": "Product Owner, Technical - AI Finance",
-      "company": "Bjak",
-      "city": "Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/product-owner-technical-ai-finance-germany-289374",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-product-manager-ai-finance-germany-129985",
-      "title": "Product Manager - AI Finance",
-      "company": "Bjak",
-      "city": "Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/product-manager-ai-finance-germany-129985",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-product-engineer-ai-finance-germany-248334",
-      "title": "Product Engineer - AI Finance",
-      "company": "Bjak",
-      "city": "Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/product-engineer-ai-finance-germany-248334",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-finance-intern-berlin-86289",
-      "title": "Finance Intern",
-      "company": "Lyceum",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/lyceum/finance-intern-berlin-86289",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-accountant-finance-specialist-berlin-143777",
-      "title": "Accountant / Finance Specialist",
-      "company": "Neotaste",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/neotaste/accountant-finance-specialist-berlin-143777",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-remote-werkstudentin-ai-automatisierung-business-development-berlin-142649",
-      "title": "Remote Werkstudent:in AI, Automatisierung & Business Development (m/w/d)",
-      "company": "Turnover Recruitment GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/turnover-recruitment-gmbh/remote-werkstudentin-ai-automatisierung-business-development-berlin-142649",
       "source": "arbeitnow"
     }
   ]
