@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T21:23:03.111339+00:00",
-  "total": 130,
+  "updated_at": "2026-12-13T20:42:12.742474+00:00",
+  "total": 127,
   "jobs": [
     {
       "id": "greenhouse-sumup-8960256002",
@@ -118,6 +118,42 @@
       "language": "unknown",
       "url": "https://n26.com/en-eu/careers/positions/8200510?gh_jid=8200510",
       "source": "greenhouse"
+    },
+    {
+      "id": "arbeitnow-senior-ma-business-analyst-berlin-396011",
+      "title": "Senior M&A Business Analyst (m/f/d)",
+      "company": "Secondfoundationgermany",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/secondfoundationgermany/senior-ma-business-analyst-berlin-396011",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-pflichtpraktikum-business-development-performance-marketing-hamburg-185634",
+      "title": "Pflichtpraktikum Business Development & Performance Marketing (m/w/d)",
+      "company": "Waxcat GmbH",
+      "city": "Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/waxcat-gmbh/pflichtpraktikum-business-development-performance-marketing-hamburg-185634",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-buchhalter-waiblingen-231573",
+      "title": "Senior Buchhalter (m/w/x)",
+      "company": "Rotzinger Group",
+      "city": "Waiblingen, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/rotzinger-group/senior-buchhalter-waiblingen-231573",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-working-student-finance-dusseldorf-141293",
+      "title": "Working Student Finance",
+      "company": "Intersnack Group GmbH & Co. KG",
+      "city": "Düsseldorf, Nordrhein-Westfalen, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/intersnack-group-gmbh-co-kg/working-student-finance-dusseldorf-141293",
+      "source": "arbeitnow"
     },
     {
       "id": "arbeitnow-technical-product-lead-ai-finance-germany-367565",
@@ -831,15 +867,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-4263",
-      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-      "company": "Kevin Kehr",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-4263",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-financial-auditor-wirtschaftspruferin-berlin-433610",
       "title": "Financial Auditor / Wirtschaftsprüfer:in (m/f/d)",
       "company": "Cortea AI",
@@ -936,15 +963,6 @@
       "city": "Munich HQ",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/senior-supply-chain-manager-munich-11430",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-buchhalter-waiblingen-282762",
-      "title": "Senior Buchhalter (m/w/x)",
-      "company": "Rotzinger Group",
-      "city": "Waiblingen, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/rotzinger-group/senior-buchhalter-waiblingen-282762",
       "source": "arbeitnow"
     },
     {
@@ -1056,6 +1074,15 @@
       "source": "arbeitnow"
     },
     {
+      "id": "arbeitnow-technical-project-manager-renewable-energy-heat-pumps-cooling-pv-bess-ev-charging-dusseldorf-476579",
+      "title": "Technical Project Manager – Renewable Energy (Heat Pumps & Cooling, PV, BESS & EV Charging)",
+      "company": "enshift AG",
+      "city": "Düsseldorf",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/enshift-ag/technical-project-manager-renewable-energy-heat-pumps-cooling-pv-bess-ev-charging-dusseldorf-476579",
+      "source": "arbeitnow"
+    },
+    {
       "id": "arbeitnow-operations-manager-capital-markets-fintech-hamburg-388178",
       "title": "Operations Manager at Fast Growing Capital Markets FinTech (m/w/d)",
       "company": "DivTax",
@@ -1116,60 +1143,6 @@
       "city": "Heidelberg, Baden-Württemberg, Deutschland",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ariba-heidelberg-15676",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-solutions-consultant-german-speaking-germany-47856",
-      "title": "Solutions Consultant (German-speaking)",
-      "company": "Profound",
-      "city": "Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/profound/solutions-consultant-german-speaking-germany-47856",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-director-business-development-munich-233863",
-      "title": "Director - Business Development",
-      "company": "Rocket Lab Corporation",
-      "city": "Munich, Bavaria, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/rocket-lab-corporation/director-business-development-munich-233863",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-real-estate-construction-project-manager-germany-gilching-333261",
-      "title": "(Senior) Real Estate & Construction Project Manager Germany (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "city": "Gilching, Bayern, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-real-estate-construction-project-manager-germany-gilching-333261",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-werkstudent-controlling-dusseldorf-414795",
-      "title": "Werkstudent (m/w/d) - Controlling",
-      "company": "Bredehorst Clinical Medical Management",
-      "city": "Düsseldorf",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/bredehorst-clinical-medical-management/werkstudent-controlling-dusseldorf-414795",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-social-media-consultant-berlin-177879",
-      "title": "Senior Social Media Consultant (m/w/d)",
-      "company": "Storymachine GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/storymachine-gmbh/senior-social-media-consultant-berlin-177879",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-digital-analytics-consultant-munich-237088",
-      "title": "Digital Analytics Consultant (m/w/d)",
-      "company": "Nayoki Performance GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/nayoki-performance-gmbh/digital-analytics-consultant-munich-237088",
       "source": "arbeitnow"
     }
   ]
