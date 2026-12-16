@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T01:47:35.922587+00:00",
-  "total": 108,
+  "updated_at": "2026-12-16T16:32:42.772875+00:00",
+  "total": 100,
   "jobs": [
     {
       "id": "greenhouse-sumup-8960256002",
@@ -18,15 +18,6 @@
       "city": "Berlin, Germany",
       "language": "unknown",
       "url": "https://sumup.com/careers/positions/8909054002?gh_jid=8909054002",
-      "source": "greenhouse"
-    },
-    {
-      "id": "greenhouse-sumup-8938520002",
-      "title": "Senior Sales Operations Manager - Partnerships",
-      "company": "sumup",
-      "city": "Berlin, Germany",
-      "language": "unknown",
-      "url": "https://sumup.com/careers/positions/8938520002?gh_jid=8938520002",
       "source": "greenhouse"
     },
     {
@@ -91,6 +82,114 @@
       "language": "unknown",
       "url": "https://n26.com/en-eu/careers/positions/8184791?gh_jid=8184791",
       "source": "greenhouse"
+    },
+    {
+      "id": "arbeitnow-ai-project-manager-munich-326013",
+      "title": "AI & Project Manager (m/w/d)",
+      "company": "Alphapet Ventures GmbH",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/ai-project-manager-munich-326013",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-e-commerce-consultant-remote-oder-vor-ort-in-dusseldorf-berlin-320409",
+      "title": "E-Commerce Consultant (m/w/d) Remote oder vor Ort in Düsseldorf",
+      "company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/uplifts-gmbh-shopify-cro-agentur/e-commerce-consultant-remote-oder-vor-ort-in-dusseldorf-berlin-320409",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-projektmanager-e-commerce-berlin-408039",
+      "title": "Projektmanager E-Commerce (m/w/d)",
+      "company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/uplifts-gmbh-shopify-cro-agentur/projektmanager-e-commerce-berlin-408039",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-project-manager-frankfurt-am-main-355399",
+      "title": "Senior Project Manager (m/f/d) - Data Center Whitespace Delivery",
+      "company": "CBRE Global Workplace Solutions / Data Center Solutions",
+      "city": "Frankfurt am Main",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/senior-project-manager-frankfurt-am-main-355399",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-project-manager-frankfurt-am-main-378487",
+      "title": "Senior Project Manager (m/w/d) - Data Center Whitespace Delivery",
+      "company": "CBRE Global Workplace Solutions / Data Center Solutions",
+      "city": "Frankfurt am Main",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/senior-project-manager-frankfurt-am-main-378487",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-business-development-innovation-manager-mittelstand-stuttgart-347342",
+      "title": "Business Development & Innovation Manager - Mittelstand",
+      "company": "Frameworx Startup & Innovation Hub",
+      "city": "Stuttgart",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/frameworx-startup-innovation-hub/business-development-innovation-manager-mittelstand-stuttgart-347342",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-controller-leipzig-335975",
+      "title": "Controller (m/w/d)",
+      "company": "fairforce.one",
+      "city": "Leipzig",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/fairforceone/controller-leipzig-335975",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-geo-ai-search-consultant-german-speaking-berlin-berlin-munchen-bavaria-18146",
+      "title": "GEO & AI Search Consultant (f/m/d) German-speaking",
+      "company": "Awin",
+      "city": "Berlin, Berlin; München, Bavaria",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/awin/geo-ai-search-consultant-german-speaking-berlin-berlin-munchen-bavaria-18146",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-geo-ai-search-consultant-deutschsprachig-berlin-berlin-munchen-bavaria-290043",
+      "title": "GEO & AI Search Consultant (f/m/d) deutschsprachig",
+      "company": "Awin",
+      "city": "Berlin, Berlin; München, Bavaria",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/awin/geo-ai-search-consultant-deutschsprachig-berlin-berlin-munchen-bavaria-290043",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-remote-product-solutions-consultant-german-speaking-479362",
+      "title": "Product Solutions Consultant - German Speaking",
+      "company": "Docebo",
+      "city": "Remote Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/docebo/remote-product-solutions-consultant-german-speaking-479362",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-232352",
+      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
+      "company": "Kevin Kehr",
+      "city": "Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-232352",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-strategy-and-business-development-manager-munich-329170",
+      "title": "Strategy and Business Development Manager",
+      "company": "Proxima Fusion GmbH",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/strategy-and-business-development-manager-munich-329170",
+      "source": "arbeitnow"
     },
     {
       "id": "arbeitnow-senior-sales-operations-manager-partnerships-berlin-167208",
@@ -193,7 +292,7 @@
     },
     {
       "id": "arbeitnow-sap-logistics-consultant-berlin-377291",
-      "title": "SAP Logistics Consultant",
+      "title": "SAP Logistics Consultant (all genders)",
       "company": "Accenture",
       "city": "Berlin",
       "language": "unknown",
@@ -534,30 +633,12 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-senior-consultant-gxp-digital-transformation-life-sciences-all-genders-berlin-408635",
-      "title": "Senior Consultant GxP & Digital Transformation | Life Sciences (all genders)",
-      "company": "AdEx Beratungs GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/adex-beratungs-gmbh/senior-consultant-gxp-digital-transformation-life-sciences-all-genders-berlin-408635",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-senior-learning-development-consultant-trainer-fur-die-maschinenraum-academy-berlin-413008",
       "title": "(Senior) Learning & Development Consultant & Trainer für die Maschinenraum Academy (m/w/d)",
       "company": "Maschinenraum",
       "city": "Berlin",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/maschinenraum/senior-learning-development-consultant-trainer-fur-die-maschinenraum-academy-berlin-413008",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-ai-project-manager-munich-143467",
-      "title": "AI & Project Manager (m/w/d)",
-      "company": "Alphapet Ventures GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/ai-project-manager-munich-143467",
       "source": "arbeitnow"
     },
     {
@@ -657,24 +738,6 @@
       "city": "Leipzig",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/iak-agrar-consulting-gmbh/assistenz-des-vorstands-mit-schwerpunkt-controlling-leipzig-387692",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-junior-finance-manager-karlsruhe-86267",
-      "title": "Junior Finance Manager (m/w/d)",
-      "company": "Knowtion GmbH",
-      "city": "Karlsruhe",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/knowtion-gmbh/junior-finance-manager-karlsruhe-86267",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-projektmanager-vollzeit-hamburg-208808",
-      "title": "Senior Projektmanager - Vollzeit (m/w/d)",
-      "company": "Cordes Consulting GmbH",
-      "city": "Hamburg, Hamburg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-projektmanager-vollzeit-hamburg-208808",
       "source": "arbeitnow"
     },
     {
@@ -837,141 +900,6 @@
       "city": "Berlin",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/fc-viktoria-1889-berlin-frauen-fussball-gmbh/praktikum-business-development-berlin-442396",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-business-development-associate-munchen-403010",
-      "title": "Business Development Associate (m/w/d)",
-      "company": "Vogel",
-      "city": "München",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/vogel/business-development-associate-munchen-403010",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-business-development-and-sales-manager-dach-region-berlin-234295",
-      "title": "Senior Business Development and Sales Manager (DACH Region)",
-      "company": "ITM Power",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/itm-power/senior-business-development-and-sales-manager-dach-region-berlin-234295",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-projektmanager-tms-process-it-nuremberg-378308",
-      "title": "Projektmanager TMS Process & IT (m/w/d)",
-      "company": "Actana Consulting Services GmbH",
-      "city": "Nuremberg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/actana-consulting-services-gmbh/projektmanager-tms-process-it-nuremberg-378308",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-consultant-mit-sparkassen-background-berlin-169983",
-      "title": "Consultant mit Sparkassen Background (m/w/d)",
-      "company": "ANGEHEUERT GmbH Personalberatung",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/consultant-mit-sparkassen-background-berlin-169983",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-working-student-business-development-cologne-455472",
-      "title": "Working Student Business Development",
-      "company": "Manugy GmbH",
-      "city": "Cologne",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/manugy-gmbh/working-student-business-development-cologne-455472",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-it-consultant-schwerpunkt-middleware-hamburg-420943",
-      "title": "IT-Consultant (m/w/d) Schwerpunkt Middleware",
-      "company": "group24 AG",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/it-consultant-schwerpunkt-middleware-hamburg-420943",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-controlling-manager-fpa-berlin-403055",
-      "title": "Senior Controlling Manager (FP&A)",
-      "company": "Lovehoney Group",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-controlling-manager-fpa-berlin-403055",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-business-development-representative-munich-85963",
-      "title": "Business Development Representative",
-      "company": "Mercura",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/mercura/business-development-representative-munich-85963",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
-      "title": "Senior Customer Operations Manager (m/w/d) – Vollzeit, deutschlandweit im Home Office",
-      "company": "Hrmony GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-finance-gn-berlin-403734",
-      "title": "Senior Consultant – Finance (gn)",
-      "company": "selected heads GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/selected-heads-gmbh/senior-consultant-finance-gn-berlin-403734",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-junior-controller-potsdam-484379",
-      "title": "Junior Controller (m/w/d)",
-      "company": "Infraneo Deutschland GmbH",
-      "city": "Potsdam",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/infraneo-deutschland-gmbh/junior-controller-potsdam-484379",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-inventory-fixed-assets-accountant-berlin-4314",
-      "title": "Senior Inventory & Fixed Assets Accountant (f/m/x)",
-      "company": "Enpal",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/enpal/senior-inventory-fixed-assets-accountant-berlin-4314",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-project-manager-integrated-security-access-control-workforce-management-frankfurt-89834",
-      "title": "Senior Project Manager (m/f/d) – Integrated Security, Access Control & Workforce Management",
-      "company": "Primion Technology GmbH",
-      "city": "Frankfurt, Hessen, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/primion-technology-gmbh/senior-project-manager-integrated-security-access-control-workforce-management-frankfurt-89834",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-strategy-director-automotive-berlin-129388",
-      "title": "Strategy Director Automotive (w/m/d)",
-      "company": "We Are Social 1",
-      "city": "Berlin, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/we-are-social-1/strategy-director-automotive-berlin-129388",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-project-manager-bonn-137717",
-      "title": "Senior Project Manager",
-      "company": "Gasfin",
-      "city": "Bonn",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/gasfin/senior-project-manager-bonn-137717",
       "source": "arbeitnow"
     }
   ]
