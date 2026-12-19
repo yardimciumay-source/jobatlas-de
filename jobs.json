@@ -1,16 +1,7 @@
 {
-  "updated_at": "2026-12-18T11:49:58.464673+00:00",
-  "total": 105,
+  "updated_at": "2026-12-19T11:18:17.571165+00:00",
+  "total": 121,
   "jobs": [
-    {
-      "id": "greenhouse-sumup-8960256002",
-      "title": "Geschäftsleiter Markt (Managing Director, Front Office) - New Regulated Financial Services Entity",
-      "company": "sumup",
-      "city": "Berlin, Germany",
-      "language": "unknown",
-      "url": "https://sumup.com/careers/positions/8960256002?gh_jid=8960256002",
-      "source": "greenhouse"
-    },
     {
       "id": "greenhouse-sumup-8909054002",
       "title": "Senior Manager Tax Planning & Strategy",
@@ -57,6 +48,15 @@
       "source": "greenhouse"
     },
     {
+      "id": "greenhouse-n26-8184791",
+      "title": "Senior Legal Counsel Banking Law",
+      "company": "n26",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://n26.com/en-eu/careers/positions/8184791?gh_jid=8184791",
+      "source": "greenhouse"
+    },
+    {
       "id": "greenhouse-n26-8200510",
       "title": "Senior Legal Counsel Banking Law",
       "company": "n26",
@@ -66,13 +66,274 @@
       "source": "greenhouse"
     },
     {
-      "id": "greenhouse-n26-8184791",
-      "title": "Senior Legal Counsel Banking Law",
-      "company": "n26",
+      "id": "arbeitnow-quantitative-finance-officer-risk-performance-reporting-frankfurt-am-main-142961",
+      "title": "Quantitative Finance Officer | Risk, Performance Reporting",
+      "company": "coni+partner AG",
+      "city": "Frankfurt am Main",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/conipartner-ag/quantitative-finance-officer-risk-performance-reporting-frankfurt-am-main-142961",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-business-operations-manager-freiburg-444542",
+      "title": "Business Operations Manager",
+      "company": "Black Forest Labs",
+      "city": "Freiburg (Germany)",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/black-forest-labs/business-operations-manager-freiburg-444542",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-business-development-manager-munich-germany-150435",
+      "title": "Senior Business Development Manager",
+      "company": "CesiumAstro",
+      "city": "Munich, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-business-development-manager-munich-germany-150435",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-project-manager-grant-projects-all-genders-munich-378397",
+      "title": "(Senior) Project Manager – Grant Projects (all genders)",
+      "company": "væridion",
+      "city": "Munich HQ",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-project-manager-grant-projects-all-genders-munich-378397",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-bilanzbuchhalterin-teilzeit-munich-219734",
+      "title": "Senior Bilanzbuchhalter*in - Teilzeit (m/w/d)",
+      "company": "Apaleo",
+      "city": "Munich, Bavaria, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/apaleo/senior-bilanzbuchhalterin-teilzeit-munich-219734",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-bilanzbuchhalterin-munich-284613",
+      "title": "Senior Bilanzbuchhalter*in (m/w/d)",
+      "company": "Apaleo",
+      "city": "Munich, Bavaria, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/apaleo/senior-bilanzbuchhalterin-munich-284613",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-erp-consultant-berlin-95512",
+      "title": "ERP-Consultant (m/w/d)",
+      "company": "enterDATA Consulting GmbH",
       "city": "Berlin",
       "language": "unknown",
-      "url": "https://n26.com/en-eu/careers/positions/8184791?gh_jid=8184791",
-      "source": "greenhouse"
+      "url": "https://www.arbeitnow.com/jobs/companies/enterdata-consulting-gmbh/erp-consultant-berlin-95512",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-orientierungspraktikum-business-development-ai-munich-424447",
+      "title": "Orientierungspraktikum Business Development & AI (m/w/d)",
+      "company": "oCKai",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/ockai/orientierungspraktikum-business-development-ai-munich-424447",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-referent-accounting-leverkusen-61297",
+      "title": "Senior Referent Accounting (m/w/d)",
+      "company": "CURRENTA GRUPPE",
+      "city": "Leverkusen, Nordrhein-Westfalen, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/currenta-gruppe/senior-referent-accounting-leverkusen-61297",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-implementation-consultant-berlin-173686",
+      "title": "Implementation Consultant (m/w/d)",
+      "company": "Cosuno",
+      "city": "Berlin/Remote",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/implementation-consultant-berlin-173686",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-sap-hcm-consultant-munich-459845",
+      "title": "SAP HCM Consultant (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sap-hcm-consultant-munich-459845",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-controller-munich-221183",
+      "title": "Controller (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/controller-munich-221183",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-private-banking-berater-ulm-270180",
+      "title": "Private Banking Berater (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "city": "Ulm",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/private-banking-berater-ulm-270180",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-research-consultant-im-bereich-marktforschung-berlin-409231",
+      "title": "Research Consultant im Bereich Marktforschung (w/m/d)",
+      "company": "Civey GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/civey-gmbh/research-consultant-im-bereich-marktforschung-berlin-409231",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-consultant-fur-informationssicherheit-gn-cologne-119535",
+      "title": "Consultant für Informationssicherheit (gn*)",
+      "company": "TÜV TRUST IT Unternehmensgruppe TÜV AUSTRIA",
+      "city": "Cologne",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/tuv-trust-it-unternehmensgruppe-tuv-austria/consultant-fur-informationssicherheit-gn-cologne-119535",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-arabic-financial-consulting-entrepreneurship-trainee-berlin-206884",
+      "title": "Arabic Financial Consulting & Entrepreneurship Trainee (m/w/d)",
+      "company": "Horbach Beratungen Berlin",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/horbach-beratungen-berlin/arabic-financial-consulting-entrepreneurship-trainee-berlin-206884",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-spanish-financial-consulting-entrepreneurship-trainee-berlin-352330",
+      "title": "Spanish Financial Consulting & Entrepreneurship - Trainee (m/w/d)",
+      "company": "Horbach Beratungen Berlin",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/horbach-beratungen-berlin/spanish-financial-consulting-entrepreneurship-trainee-berlin-352330",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-mdm-consultant-berlin-463565",
+      "title": "MDM Consultant",
+      "company": "Xtentio Consulting GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/xtentio-consulting-gmbh/mdm-consultant-berlin-463565",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-projektmanager-mwd-fur-polizei-innere-sicherheit-heidelberg-301775",
+      "title": "Projektmanager (m,w,d) für Polizei / innere Sicherheit",
+      "company": "Codefy GmbH",
+      "city": "Heidelberg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/codefy-gmbh/projektmanager-mwd-fur-polizei-innere-sicherheit-heidelberg-301775",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-junior-professional-consultant-ivalua-test-training-berlin-95617",
+      "title": "Junior / Professional Consultant Ivalua – Test & Training (m/w/d)",
+      "company": "parasus GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/parasus-gmbh/junior-professional-consultant-ivalua-test-training-berlin-95617",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-accountant-all-genders-berlin-47791",
+      "title": "Senior Accountant (All genders)",
+      "company": "Skdse",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-accountant-all-genders-berlin-47791",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-media-consultant-mensch-gaming-entertainment-frankfurt-433392",
+      "title": "Senior Media Consultant (Mensch) Gaming & Entertainment",
+      "company": "wppmedia",
+      "city": "Frankfurt",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-media-consultant-mensch-gaming-entertainment-frankfurt-433392",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-media-consultant-mensch-finance-frankfurt-129343",
+      "title": "Senior Media Consultant (Mensch) Finance",
+      "company": "wppmedia",
+      "city": "Frankfurt",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-media-consultant-mensch-finance-frankfurt-129343",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-data-strategy-mensch-dusseldorf-frankfurt-munich-159286",
+      "title": "Senior Consultant Data Strategy  (Mensch)",
+      "company": "wppmedia",
+      "city": "Dusseldorf; Frankfurt; Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-consultant-data-strategy-mensch-dusseldorf-frankfurt-munich-159286",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-director-data-strategy-mensch-dusseldorf-frankfurt-hamburg-munich-320595",
+      "title": "Director Data Strategy (Mensch)",
+      "company": "wppmedia",
+      "city": "Dusseldorf; Frankfurt; Hamburg; Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/director-data-strategy-mensch-dusseldorf-frankfurt-hamburg-munich-320595",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-associate-director-team-lead-media-consulting-mensch-gaming-entertainment-frankfurt-167046",
+      "title": "Associate Director / Team Lead Media Consulting (Mensch) Gaming & Entertainment",
+      "company": "wppmedia",
+      "city": "Frankfurt",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/associate-director-team-lead-media-consulting-mensch-gaming-entertainment-frankfurt-167046",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-projektmanager-qara-grafelfing-494434",
+      "title": "Projektmanager - QA&RA",
+      "company": "Kijimea",
+      "city": "Gräfelfing/Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/kijimea/projektmanager-qara-grafelfing-494434",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-junior-business-analyst-functional-consultant-ivalua-srm-s2c-berlin-249869",
+      "title": "Junior Business Analyst / Functional Consultant Ivalua – SRM & S2C (m/w/d)",
+      "company": "parasus GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/parasus-gmbh/junior-business-analyst-functional-consultant-ivalua-srm-s2c-berlin-249869",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-management-consultant-test-manager-munich-368879",
+      "title": "Management Consultant Test Manager (m/w/d)",
+      "company": "QESTIT",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/qestit/management-consultant-test-manager-munich-368879",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-beraterin-fur-business-continuity-management-gn-cologne-491256",
+      "title": "(Senior) Consultant für Business Continuity Management (gn*)",
+      "company": "TÜV TRUST IT Unternehmensgruppe TÜV AUSTRIA",
+      "city": "Cologne",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/tuv-trust-it-unternehmensgruppe-tuv-austria/senior-beraterin-fur-business-continuity-management-gn-cologne-491256",
+      "source": "arbeitnow"
     },
     {
       "id": "arbeitnow-operations-manager-abrechnung-kundenbetreuung-hamburg-189627",
@@ -526,7 +787,7 @@
     },
     {
       "id": "arbeitnow-e-commerce-consultant-remote-oder-vor-ort-in-dusseldorf-berlin-320409",
-      "title": "E-Commerce Consultant (m/w/d) Remote oder vor Ort in Düsseldorf",
+      "title": "E-Commerce Consultant (m/w/d) Remote oder vor Ort",
       "company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
       "city": "Berlin",
       "language": "unknown",
@@ -535,7 +796,7 @@
     },
     {
       "id": "arbeitnow-projektmanager-e-commerce-berlin-408039",
-      "title": "Projektmanager E-Commerce (m/w/d)",
+      "title": "Projektmanager E-Commerce (m/w/d) Remote oder vor Ort",
       "company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
       "city": "Berlin",
       "language": "unknown",
@@ -732,78 +993,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-senior-corporate-finance-manager-koln-145863",
-      "title": "Senior Corporate Finance Manager (m/w/d)",
-      "company": "Emp 1",
-      "city": "Köln",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/emp-1/senior-corporate-finance-manager-koln-145863",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-projektmanagerin-energielosungen-quartiere-koln-306078",
-      "title": "(Senior) Projektmanager:in - Energielösungen & Quartiere",
-      "company": "Emp 1",
-      "city": "Köln",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/emp-1/senior-projektmanagerin-energielosungen-quartiere-koln-306078",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-junior-product-manager-business-analyst-munchen-157256",
-      "title": "Junior Product Manager & Business Analyst (m/w/d)",
-      "company": "Doo",
-      "city": "München",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/doo/junior-product-manager-business-analyst-munchen-157256",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-defence-geostrategy-berlin-mitte-333093",
-      "title": "Senior Consultant Defence & Geostrategy (m/w/x)",
-      "company": "Christundcompany",
-      "city": "Berlin Mitte",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/christundcompany/senior-consultant-defence-geostrategy-berlin-mitte-333093",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-accounting-specialist-all-genders-in-berlin-164080",
-      "title": "(Senior) Accounting Specialist (all genders) in Berlin",
-      "company": "Homaris",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/homaris/senior-accounting-specialist-all-genders-in-berlin-164080",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-werkstudent-finance-hamburg-210101",
-      "title": "Werkstudent Finance (m/w/d)",
-      "company": "Deutsche GigaNetz GmbH",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/deutsche-giganetz-gmbh/werkstudent-finance-hamburg-210101",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-accountant-bilanzbuchhalter-hamburg-405668",
-      "title": "Senior Accountant / Bilanzbuchhalter (m/w/d)",
-      "company": "Deutsche GigaNetz GmbH",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/deutsche-giganetz-gmbh/senior-accountant-bilanzbuchhalter-hamburg-405668",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-power-bi-consultant-koln-25206",
-      "title": "Senior Power BI Consultant (m/w/d)",
-      "company": "Datasolut Gmbh",
-      "city": "Köln",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/datasolut-gmbh/senior-power-bi-consultant-koln-25206",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-senior-people-operations-manager-berlin-185170",
       "title": "Senior People Operations Manager (f/m/d)",
       "company": "bunch",
@@ -828,15 +1017,6 @@
       "city": "Hamburg",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/msp-ag/project-manager-digital-solutions-hamburg-341712",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-ai-operations-manager-munich-195572",
-      "title": "AI Operations Manager (m/w/d)",
-      "company": "Cyrus Digital GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/ai-operations-manager-munich-195572",
       "source": "arbeitnow"
     },
     {
@@ -909,42 +1089,6 @@
       "city": "Berlin",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/secondfoundationgermany/senior-ma-business-analyst-berlin-396011",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-pflichtpraktikum-business-development-performance-marketing-hamburg-185634",
-      "title": "Pflichtpraktikum Business Development & Performance Marketing (m/w/d)",
-      "company": "Waxcat GmbH",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/waxcat-gmbh/pflichtpraktikum-business-development-performance-marketing-hamburg-185634",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-working-student-finance-dusseldorf-141293",
-      "title": "Working Student Finance",
-      "company": "Intersnack Group GmbH & Co. KG",
-      "city": "Düsseldorf, Nordrhein-Westfalen, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/intersnack-group-gmbh-co-kg/working-student-finance-dusseldorf-141293",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-technical-product-lead-ai-finance-germany-367565",
-      "title": "Technical Product Lead - AI Finance",
-      "company": "Bjak",
-      "city": "Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/technical-product-lead-ai-finance-germany-367565",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-technical-product-manager-ai-finance-germany-11221",
-      "title": "Technical Product Manager - AI Finance",
-      "company": "Bjak",
-      "city": "Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/technical-product-manager-ai-finance-germany-11221",
       "source": "arbeitnow"
     }
   ]
