@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T11:18:17.571165+00:00",
-  "total": 121,
+  "updated_at": "2026-12-20T11:26:52.658509+00:00",
+  "total": 125,
   "jobs": [
     {
       "id": "greenhouse-sumup-8909054002",
@@ -64,6 +64,87 @@
       "language": "unknown",
       "url": "https://n26.com/en-eu/careers/positions/8200510?gh_jid=8200510",
       "source": "greenhouse"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-media-mensch-hamburg-145611",
+      "title": "Senior Consultant Media (Mensch)",
+      "company": "wppmedia",
+      "city": "Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-consultant-media-mensch-hamburg-145611",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-media-mensch-munich-356722",
+      "title": "Senior Consultant Media (Mensch)",
+      "company": "wppmedia",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-consultant-media-mensch-munich-356722",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-associate-director-partner-investment-mensch-dusseldorf-376915",
+      "title": "Associate Director Partner Investment (Mensch)",
+      "company": "wppmedia",
+      "city": "Dusseldorf",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/associate-director-partner-investment-mensch-dusseldorf-376915",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-tax-and-accuonting-team-assistant-berlin-232055",
+      "title": "Tax and Accuonting Team Assistant (m/w/d)",
+      "company": "bunch",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/bunch/tax-and-accuonting-team-assistant-berlin-232055",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-team-assistant-tax-and-accounting-berlin-396803",
+      "title": "Team Assistant - Tax and Accounting (f/m/d)",
+      "company": "bunch",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/bunch/team-assistant-tax-and-accounting-berlin-396803",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-data-protection-and-compliance-consultant-munchen-bayern-210389",
+      "title": "Data Protection and Compliance Consultant (m/f/d)",
+      "company": "commercetools",
+      "city": "München, Bayern",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/commercetools/data-protection-and-compliance-consultant-munchen-bayern-210389",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-business-development-manager-munich-8684",
+      "title": "(Senior) Business Development Manager (m/f/x)",
+      "company": "FINN",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/finn/senior-business-development-manager-munich-8684",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-talent-people-strategy-internship-all-genders-munich-49549",
+      "title": "Talent & People Strategy Internship (all genders)",
+      "company": "Lio",
+      "city": "Munich Office",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/talent-people-strategy-internship-all-genders-munich-49549",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-api-consultant-technical-sales-hamburg-or-berlin-185330",
+      "title": "API Consultant - Technical Sales (m/f/d)",
+      "company": "Statista",
+      "city": "Hamburg or Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/statista/api-consultant-technical-sales-hamburg-or-berlin-185330",
+      "source": "arbeitnow"
     },
     {
       "id": "arbeitnow-quantitative-finance-officer-risk-performance-reporting-frankfurt-am-main-142961",
@@ -840,24 +921,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-geo-ai-search-consultant-german-speaking-berlin-berlin-munchen-bavaria-18146",
-      "title": "GEO & AI Search Consultant (f/m/d) German-speaking",
-      "company": "Awin",
-      "city": "Berlin, Berlin; München, Bavaria",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/awin/geo-ai-search-consultant-german-speaking-berlin-berlin-munchen-bavaria-18146",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-geo-ai-search-consultant-deutschsprachig-berlin-berlin-munchen-bavaria-290043",
-      "title": "GEO & AI Search Consultant (f/m/d) deutschsprachig",
-      "company": "Awin",
-      "city": "Berlin, Berlin; München, Bavaria",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/awin/geo-ai-search-consultant-deutschsprachig-berlin-berlin-munchen-bavaria-290043",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-remote-product-solutions-consultant-german-speaking-479362",
       "title": "Product Solutions Consultant - German Speaking",
       "company": "Docebo",
@@ -867,30 +930,12 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-232352",
-      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-      "company": "Kevin Kehr",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-232352",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-strategy-and-business-development-manager-munich-329170",
       "title": "Strategy and Business Development Manager",
       "company": "Proxima Fusion GmbH",
       "city": "Munich",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/strategy-and-business-development-manager-munich-329170",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-sales-operations-manager-partnerships-berlin-167208",
-      "title": "Senior Sales Operations Manager - Partnerships",
-      "company": "SumUp",
-      "city": "Berlin, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/sumup/senior-sales-operations-manager-partnerships-berlin-167208",
       "source": "arbeitnow"
     },
     {
@@ -1080,15 +1125,6 @@
       "city": "Düsseldorf",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/karriereweg-gmbh/sap-hcm-consultant-payroll-pa-py-dusseldorf-338961",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-ma-business-analyst-berlin-396011",
-      "title": "Senior M&A Business Analyst (m/f/d)",
-      "company": "Secondfoundationgermany",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/secondfoundationgermany/senior-ma-business-analyst-berlin-396011",
       "source": "arbeitnow"
     }
   ]
