@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T12:56:09.956108+00:00",
-  "total": 144,
+  "updated_at": "2026-12-24T13:00:33.198798+00:00",
+  "total": 157,
   "jobs": [
     {
       "id": "greenhouse-sumup-8909054002",
@@ -48,6 +48,15 @@
       "source": "greenhouse"
     },
     {
+      "id": "greenhouse-n26-8200510",
+      "title": "Senior Legal Counsel Banking Law",
+      "company": "n26",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://n26.com/en-eu/careers/positions/8200510?gh_jid=8200510",
+      "source": "greenhouse"
+    },
+    {
       "id": "greenhouse-n26-8184791",
       "title": "Senior Legal Counsel Banking Law",
       "company": "n26",
@@ -57,13 +66,229 @@
       "source": "greenhouse"
     },
     {
-      "id": "greenhouse-n26-8200510",
-      "title": "Senior Legal Counsel Banking Law",
-      "company": "n26",
+      "id": "arbeitnow-senior-manager-reactivation-strategy-all-genders-berlin-berlin-460393",
+      "title": "Senior Manager Reactivation Strategy ( all genders)",
+      "company": "hellofresh",
+      "city": "Berlin, Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-manager-reactivation-strategy-all-genders-berlin-berlin-460393",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-director-of-engineering-supply-chain-technology-all-genders-berlin-berlin-216367",
+      "title": "Director of Engineering, Supply Chain Technology (all genders)",
+      "company": "hellofresh",
+      "city": "Berlin, Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-of-engineering-supply-chain-technology-all-genders-berlin-berlin-216367",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-founders-associate-finance-germany-17864",
+      "title": "Founders Associate Finance (m/w/d)",
+      "company": "Planeco",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/planeco/founders-associate-finance-germany-17864",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-principal-cyber-strategy-architecture-consultant-frankfurt-am-main-54164",
+      "title": "Principal Cyber Strategy & Architecture Consultant (m/w/d)",
+      "company": "NVISO",
+      "city": "Frankfurt am Main",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/nviso/principal-cyber-strategy-architecture-consultant-frankfurt-am-main-54164",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-project-manager-maritime-situational-awareness-msa-berlin-435621",
+      "title": "Project Manager - Maritime Situational Awareness (MSA) (d/f/m)",
+      "company": "Project Q",
+      "city": "Berlin-Mitte",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/project-q/project-manager-maritime-situational-awareness-msa-berlin-435621",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-commercial-manager-leverkusen-95133",
+      "title": "(Senior) Commercial Manager (m/w/d)",
+      "company": "CURRENTA GRUPPE",
+      "city": "Leverkusen, Nordrhein-Westfalen, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/currenta-gruppe/senior-commercial-manager-leverkusen-95133",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-business-development-working-student-german-speaking-berlin-36175",
+      "title": "Business Development Working Student (German-speaking)",
+      "company": "via",
       "city": "Berlin",
       "language": "unknown",
-      "url": "https://n26.com/en-eu/careers/positions/8200510?gh_jid=8200510",
-      "source": "greenhouse"
+      "url": "https://www.arbeitnow.com/jobs/companies/via/business-development-working-student-german-speaking-berlin-36175",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-solutions-consultant-value-engineering-berlin-60870",
+      "title": "Senior Solutions Consultant (Value Engineering) (m/w/d)",
+      "company": "SPREAD GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-solutions-consultant-value-engineering-berlin-60870",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-working-student-business-analyst-dusseldorf-north-rhine-westphalia-145815",
+      "title": "Working Student - Business Analyst (m/w/d)",
+      "company": "Teampicnic",
+      "city": "Düsseldorf, North Rhine-Westphalia",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/working-student-business-analyst-dusseldorf-north-rhine-westphalia-145815",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-supply-chain-analytics-business-lead-dusseldorf-north-rhine-westphalia-99345",
+      "title": "Supply Chain & Analytics Business Lead (m/w/d)",
+      "company": "Teampicnic",
+      "city": "Düsseldorf, North Rhine-Westphalia",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/supply-chain-analytics-business-lead-dusseldorf-north-rhine-westphalia-99345",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-supply-chain-analytics-business-lead-hamburg-hamburg-6415",
+      "title": "Supply Chain & Analytics Business Lead (m/w/d)",
+      "company": "Teampicnic",
+      "city": "Hamburg, Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/supply-chain-analytics-business-lead-hamburg-hamburg-6415",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-business-development-representative-munich-112669",
+      "title": "Business Development Representative",
+      "company": "Finto",
+      "city": "Finto HQ, Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/finto/business-development-representative-munich-112669",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-head-of-supply-chain-berlin-420717",
+      "title": "Head of Supply Chain (m/f/d)",
+      "company": "Yepoda",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/yepoda/head-of-supply-chain-berlin-420717",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-operations-strategy-working-student-compliance-berlin-472956",
+      "title": "Operations & Strategy Working Student - Compliance",
+      "company": "bunch",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/bunch/operations-strategy-working-student-compliance-berlin-472956",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-technical-project-manager-electronics-systems-gilching-217274",
+      "title": "(Senior) Technical Project Manager - Electronics Systems (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "city": "Gilching, Bayern, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-technical-project-manager-electronics-systems-gilching-217274",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-junior-projektmanager-berlin-302056",
+      "title": "Junior Projektmanager (m/w/d)",
+      "company": "KlickBoost GmbH",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/klickboost-gmbh/junior-projektmanager-berlin-302056",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-projektmanagerin-onboarding-integration-berlin-181363",
+      "title": "(Senior) Projektmanager:in Onboarding & Integration (m/w/d)",
+      "company": "Ralph",
+      "city": "Berlin HQ",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/ralph/senior-projektmanagerin-onboarding-integration-berlin-181363",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-394284",
+      "title": "Junior Consultant Digitalisierung – für Berufseinsteiger & Quereinsteiger (m/w/d)",
+      "company": "Digitalagentur1 GmbH",
+      "city": "Aichach, Bayern, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-394284",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-transportation-management-frankfurt-am-main-85343",
+      "title": "Senior Consultant (w/m/d) - Transportation Management",
+      "company": "Miebach Consulting GmbH",
+      "city": "Frankfurt am Main, Hessen, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/miebach-consulting-gmbh/senior-consultant-transportation-management-frankfurt-am-main-85343",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-praktikant-transformation-consulting-frankfurt-am-main-183221",
+      "title": "Praktikant Transformation Consulting (m/w/d)",
+      "company": "ConMendo GmbH",
+      "city": "Frankfurt am Main",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/conmendo-gmbh/praktikant-transformation-consulting-frankfurt-am-main-183221",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-it-service-project-manager-bonn-217198",
+      "title": "IT Service & Project Manager (m/w/d)",
+      "company": "H&G Hansen & Gieraths EDV Vertriebsgesellschaft mbH",
+      "city": "Bonn",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/hg-hansen-gieraths-edv-vertriebsgesellschaft-mbh/it-service-project-manager-bonn-217198",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-consultant-fur-enterprise-netzwerke-all-genders-dusseldorf-181072",
+      "title": "Consultant für Enterprise-Netzwerke (all genders)",
+      "company": "Accenture",
+      "city": "Düsseldorf",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/accenture/consultant-fur-enterprise-netzwerke-all-genders-dusseldorf-181072",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602",
+      "title": "Consultant Hybrid Cloud & Agentic AI (all genders)",
+      "company": "Accenture",
+      "city": "Frankfurt am Main",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/accenture/consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-associate-consultant-frankfurt-am-main-140655",
+      "title": "Associate Consultant (m/w/d)",
+      "company": "Oco Global GmbH",
+      "city": "Frankfurt am Main",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/oco-global-gmbh/associate-consultant-frankfurt-am-main-140655",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-werkstudent-procurement-mobility-augsburg-107270",
+      "title": "Werkstudent (m/w/d) Procurement & Mobility",
+      "company": "pd media",
+      "city": "Augsburg, Bayern, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/pd-media/werkstudent-procurement-mobility-augsburg-107270",
+      "source": "arbeitnow"
     },
     {
       "id": "arbeitnow-it-projektmanager-infrastruktur-network-security-dusseldorf-284083",
@@ -877,7 +1102,7 @@
     },
     {
       "id": "arbeitnow-research-consultant-im-bereich-marktforschung-berlin-409231",
-      "title": "Research Consultant im Bereich Marktforschung (w/m/d)",
+      "title": "Research Consultant im Bereich Marktforschung (w|m|d)",
       "company": "Civey GmbH",
       "city": "Berlin",
       "language": "unknown",
@@ -1188,114 +1413,6 @@
       "city": "Hamburg",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/sheko-gmbh/finance-manager-100-business-partnering-fpa-finance-operations-hamburg-341536",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-465849",
-      "title": "Werkstudent:in / Praktikant:in: Analytics Engineering & BI – Supply Chain (m/w/d)",
-      "company": "1KOMMA5˚",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/werkstudentin-praktikantin-analytics-engineering-bi-supply-chain-berlin-465849",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-head-of-finance-berlin-75383",
-      "title": "Head of Finance (m/w/d)",
-      "company": "erdbär GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/erdbar-gmbh/head-of-finance-berlin-75383",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-digital-procurement-eprocurement-berlin-205741",
-      "title": "(Senior) Consultant (w/m/d) Digital Procurement / eProcurement",
-      "company": "parasus GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/parasus-gmbh/senior-consultant-digital-procurement-eprocurement-berlin-205741",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-procurement-manager-eclss-tcs-munich-419849",
-      "title": "Procurement Manager -ECLSS/TCS",
-      "company": "The Exploration Company",
-      "city": "Munich, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/procurement-manager-eclss-tcs-munich-419849",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-account-und-projekt-manager-mit-schwerpunkt-digital-regensburg-237107",
-      "title": "Account- und Projektmanager mit Schwerpunkt \"Digital\" (m/w/d)",
-      "company": "FULLHAUS GmbH",
-      "city": "Regensburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/fullhaus-gmbh/account-und-projekt-manager-mit-schwerpunkt-digital-regensburg-237107",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-sales-consultant-vollzeit-german-speaking-freiburg-138171",
-      "title": "Senior Sales Consultant - Vollzeit (German Speaking)",
-      "company": "Swiss Life Select",
-      "city": "Freiburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/swiss-life-select/senior-sales-consultant-vollzeit-german-speaking-freiburg-138171",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-business-development-manager-dual-use-all-genders-munich-326640",
-      "title": "Business Development Manager – Dual Use (all genders)",
-      "company": "væridion",
-      "city": "Munich HQ",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/business-development-manager-dual-use-all-genders-munich-326640",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-controller-grafelfing-148939",
-      "title": "Controller",
-      "company": "futrue",
-      "city": "Gräfelfing/Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/futrue/controller-grafelfing-148939",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-trainee-finance-grafelfing-265758",
-      "title": "Trainee Finance",
-      "company": "futrue",
-      "city": "Gräfelfing/Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/futrue/trainee-finance-grafelfing-265758",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-commercial-project-manager-german-required-munich-300281",
-      "title": "Commercial Project Manager (m/f/d) | German Required",
-      "company": "Yoummday",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/yoummday/commercial-project-manager-german-required-munich-300281",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-project-manager-solutions-architect-munich-75090",
-      "title": "Project Manager / Solutions Architect (m/w/d)",
-      "company": "A2Mac1",
-      "city": "Munich, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/a2mac1/project-manager-solutions-architect-munich-75090",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-supply-chain-planning-frankfurt-am-main-407737",
-      "title": "Senior Consultant (w/m/d) - Supply Chain Planning",
-      "company": "Miebach Consulting GmbH",
-      "city": "Frankfurt am Main, Hessen, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/miebach-consulting-gmbh/senior-consultant-supply-chain-planning-frankfurt-am-main-407737",
       "source": "arbeitnow"
     }
   ]
