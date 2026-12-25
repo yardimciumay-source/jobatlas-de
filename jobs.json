@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:00:33.198798+00:00",
+  "updated_at": "2026-12-25T12:53:38.388917+00:00",
   "total": 157,
   "jobs": [
     {
@@ -64,6 +64,141 @@
       "language": "unknown",
       "url": "https://n26.com/en-eu/careers/positions/8184791?gh_jid=8184791",
       "source": "greenhouse"
+    },
+    {
+      "id": "arbeitnow-senior-business-consultant-management-accounting-global-steering-heidelberg-440117",
+      "title": "(Senior) Business Consultant (m/w/d) Management Accounting & Global Steering",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-business-consultant-management-accounting-global-steering-heidelberg-440117",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-investment-consultant-wohn-geschaftshauser-berlin-25767",
+      "title": "Senior Investment Consultant Wohn- & Geschäftshäuser (m/w/d) Berlin",
+      "company": "PlanetHome Group GmbH",
+      "city": "Berlin, Berlin, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/planethome-group-gmbh/senior-investment-consultant-wohn-geschaftshauser-berlin-25767",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-investment-consultant-wohn-geschaftshauser-hamburg-182639",
+      "title": "Senior Investment Consultant Wohn- & Geschäftshäuser (m/w/d) Hamburg",
+      "company": "PlanetHome Group GmbH",
+      "city": "Hamburg, Hamburg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/planethome-group-gmbh/senior-investment-consultant-wohn-geschaftshauser-hamburg-182639",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-investment-consultant-wohn-geschaftshauser-koln-263113",
+      "title": "Senior Investment Consultant Wohn- & Geschäftshäuser (m/w/d) Köln",
+      "company": "PlanetHome Group GmbH",
+      "city": "Köln, Nordrhein-Westfalen, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/planethome-group-gmbh/senior-investment-consultant-wohn-geschaftshauser-koln-263113",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-investment-consultant-wohn-geschaftshauser-dusseldorf-465791",
+      "title": "Senior Investment Consultant Wohn- & Geschäftshäuser (m/w/d) Düsseldorf",
+      "company": "PlanetHome Group GmbH",
+      "city": "Düsseldorf, Nordrhein-Westfalen, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/planethome-group-gmbh/senior-investment-consultant-wohn-geschaftshauser-dusseldorf-465791",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-investment-consultant-wohn-geschaftshauser-frankfurt-frankfurt-am-main-397976",
+      "title": "Senior Investment Consultant Wohn- & Geschäftshäuser (m/w/d) Frankfurt",
+      "company": "PlanetHome Group GmbH",
+      "city": "Frankfurt am Main, Hessen, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/planethome-group-gmbh/senior-investment-consultant-wohn-geschaftshauser-frankfurt-frankfurt-am-main-397976",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-investment-consultant-wohn-geschaftshauser-stuttgart-5941",
+      "title": "Senior Investment Consultant Wohn- & Geschäftshäuser (m/w/d) Stuttgart",
+      "company": "PlanetHome Group GmbH",
+      "city": "Stuttgart, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/planethome-group-gmbh/senior-investment-consultant-wohn-geschaftshauser-stuttgart-5941",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-investment-consultant-wohn-geschaftshauser-leipzig-433281",
+      "title": "Senior Investment Consultant Wohn- & Geschäftshäuser (m/w/d) Leipzig",
+      "company": "PlanetHome Group GmbH",
+      "city": "Leipzig, Sachsen, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/planethome-group-gmbh/senior-investment-consultant-wohn-geschaftshauser-leipzig-433281",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-investment-consultant-wohn-geschaftshauser-dresden-137605",
+      "title": "Senior Investment Consultant Wohn- & Geschäftshäuser (m/w/d) Dresden",
+      "company": "PlanetHome Group GmbH",
+      "city": "Dresden, Sachsen, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/planethome-group-gmbh/senior-investment-consultant-wohn-geschaftshauser-dresden-137605",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-commercial-manager-hamburg-275189",
+      "title": "Senior Commercial Manager",
+      "company": "freiheit.com technologies",
+      "city": "Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/freiheitcom-technologies/senior-commercial-manager-hamburg-275189",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-solutions-consultant-stuttgart-10518",
+      "title": "Senior Solutions Consultant (f/m/d)",
+      "company": "Markt Pilot",
+      "city": "Stuttgart",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/markt-pilot/senior-solutions-consultant-stuttgart-10518",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774",
+      "title": "SAP Ariba Expert – AI Procurement Integration (all genders)",
+      "company": "Lio",
+      "city": "Munich Office",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-praktikum-go-to-market-strategy-product-strategy-berlin-54355",
+      "title": "Praktikum Go-To-Market-Strategy & Product Strategy (x/f/m)",
+      "company": "Doctolib",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/praktikum-go-to-market-strategy-product-strategy-berlin-54355",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-business-development-bdr-munich-493463",
+      "title": "Business Development / BDR (m/w/d)",
+      "company": "Carwow",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/carwow/business-development-bdr-munich-493463",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-sales-consultant-munich-451794",
+      "title": "Sales Consultant (m/w/d)",
+      "company": "Carwow",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/carwow/sales-consultant-munich-451794",
+      "source": "arbeitnow"
     },
     {
       "id": "arbeitnow-senior-manager-reactivation-strategy-all-genders-berlin-berlin-460393",
@@ -822,15 +957,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-strategy-business-operations-manager-global-licensing-statista-r-hamburg-331944",
-      "title": "Strategy & Business Operations Manager – Global Licensing Statista R (m/f/d)",
-      "company": "Statista",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/statista/strategy-business-operations-manager-global-licensing-statista-r-hamburg-331944",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-business-development-manager-frankfurt-10580",
       "title": "Business Development Manager (m/w/d)",
       "company": "Iwoca.co.uk",
@@ -1236,15 +1362,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-management-consultant-test-manager-munich-368879",
-      "title": "Management Consultant Test Manager (m/w/d)",
-      "company": "QESTIT",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/qestit/management-consultant-test-manager-munich-368879",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-senior-beraterin-fur-business-continuity-management-gn-cologne-491256",
       "title": "(Senior) Consultant (gn*) für Business Continuity Management",
       "company": "TÜV TRUST IT Unternehmensgruppe TÜV AUSTRIA",
@@ -1254,165 +1371,48 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-operations-manager-abrechnung-kundenbetreuung-hamburg-189627",
-      "title": "Operations Manager Abrechnung & Kundenbetreuung (M/W/D)",
-      "company": "stroya GmbH",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/stroya-gmbh/operations-manager-abrechnung-kundenbetreuung-hamburg-189627",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-online-marketing-projektmanagerin-hamburg-73424",
-      "title": "Online Marketing Projektmanager:in (m/w/d)",
-      "company": "trafficdesign GmbH",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/trafficdesign-gmbh/online-marketing-projektmanagerin-hamburg-73424",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-praktikantin-strategic-finance-fpa-hamburg-114429",
-      "title": "Praktikant:in Strategic Finance / FP&A (m/w/d)",
-      "company": "1KOMMA5˚",
-      "city": "Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-strategic-finance-fpa-hamburg-114429",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-financial-services-data-ai-munchen-bavaria-11558",
-      "title": "Senior Consultant - Financial Services / Data & AI (m/f/d)",
-      "company": "Alaika",
-      "city": "München, Bavaria",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/alaika/senior-consultant-financial-services-data-ai-munchen-bavaria-11558",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-recruiter-financial-services-data-ai-munchen-bavaria-383982",
-      "title": "Recruiter - Financial Services / Data & AI (m/f/d)",
-      "company": "Alaika",
-      "city": "München, Bavaria",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/alaika/recruiter-financial-services-data-ai-munchen-bavaria-383982",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-principal-consultant-financial-services-munchen-bavaria-279585",
-      "title": "Principal Consultant - Financial Services (m/f/d)",
-      "company": "Alaika",
-      "city": "München, Bavaria",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/alaika/principal-consultant-financial-services-munchen-bavaria-279585",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-principal-consultant-data-ai-munchen-bavaria-211688",
-      "title": "Principal Consultant - Data & AI (m/f/d)",
-      "company": "Alaika",
-      "city": "München, Bavaria",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/alaika/principal-consultant-data-ai-munchen-bavaria-211688",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-consulting-manager-financial-services-data-ai-munchen-bavaria-195664",
-      "title": "Consulting Manager - Financial Services / Data & AI (m/f/d)",
-      "company": "Alaika",
-      "city": "München, Bavaria",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/alaika/consulting-manager-financial-services-data-ai-munchen-bavaria-195664",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-associate-partner-financial-services-data-ai-munchen-bavaria-15617",
-      "title": "Associate Partner - Financial Services / Data & AI (m/f/d)",
-      "company": "Alaika",
-      "city": "München, Bavaria",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/alaika/associate-partner-financial-services-data-ai-munchen-bavaria-15617",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-remote-senior-group-accountant-french-speaking-432885",
-      "title": "Senior Group Accountant (French speaking) (f/m/d)",
-      "company": "CoachHub",
-      "city": "Germany (Remote)",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/coachhub/remote-senior-group-accountant-french-speaking-432885",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-investment-manager-early-stage-ventures-munich-149692",
-      "title": "Investment Manager - Early Stage Ventures (m/f/d)",
-      "company": "Viessmann",
-      "city": "Munich Office",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/viessmann/investment-manager-early-stage-ventures-munich-149692",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-business-development-manager-sap-ppg-plm-dusseldorf-492706",
-      "title": "Business Development Manager SAP PPG / PLM (m/w/d)",
-      "company": "BDF EXPERTS",
-      "city": "Düsseldorf",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/bdf-experts/business-development-manager-sap-ppg-plm-dusseldorf-492706",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-finance-transformation-advisor-dusseldorf-387211",
-      "title": "Senior Finance Transformation Advisor",
-      "company": "Intersnack Group GmbH & Co. KG",
-      "city": "Düsseldorf, Nordrhein-Westfalen, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/intersnack-group-gmbh-co-kg/senior-finance-transformation-advisor-dusseldorf-387211",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-operations-manager-berlin-6376",
-      "title": "Operations Manager",
-      "company": "Getyourguide",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/operations-manager-berlin-6376",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-head-of-finance-munich-103248",
-      "title": "Head of Finance (m/w/d)",
-      "company": "encosa energy GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/encosa-energy-gmbh/head-of-finance-munich-103248",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-consultant-netzwerk-security-leipzig-12755",
-      "title": "Consultant (m/w/d) Netzwerk & Security",
-      "company": "EWERK GROUP",
-      "city": "Leipzig",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewerk-group/consultant-netzwerk-security-leipzig-12755",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-consultant-data-center-infrastructure-leipzig-496",
-      "title": "Consultant (m/w/d) Data Center & Infrastructure",
-      "company": "EWERK GROUP",
-      "city": "Leipzig",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewerk-group/consultant-data-center-infrastructure-leipzig-496",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-finance-manager-100-business-partnering-fpa-finance-operations-hamburg-341536",
       "title": "Head of Controlling (m/w/d)",
       "company": "SHEKO GmbH",
       "city": "Hamburg",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/sheko-gmbh/finance-manager-100-business-partnering-fpa-finance-operations-hamburg-341536",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-e-commerce-consultant-remote-oder-vor-ort-in-dusseldorf-berlin-320409",
+      "title": "E-Commerce Consultant (m/w/d) Remote oder vor Ort",
+      "company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/uplifts-gmbh-shopify-cro-agentur/e-commerce-consultant-remote-oder-vor-ort-in-dusseldorf-berlin-320409",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-projektmanager-e-commerce-berlin-408039",
+      "title": "Projektmanager E-Commerce (m/w/d) Remote oder vor Ort",
+      "company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/uplifts-gmbh-shopify-cro-agentur/projektmanager-e-commerce-berlin-408039",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-learning-development-consultant-trainer-fur-die-maschinenraum-academy-berlin-413008",
+      "title": "(Senior) Learning & Development Consultant & Trainer für die Maschinenraum Academy (m/w/d)",
+      "company": "Maschinenraum",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/maschinenraum/senior-learning-development-consultant-trainer-fur-die-maschinenraum-academy-berlin-413008",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-projektmanager-mwd-fur-softwareprojekte-im-infrastrukturbau-heidelberg-357178",
+      "title": "Projektmanager (m,w,d) für Infrastrukturbau",
+      "company": "Codefy GmbH",
+      "city": "Heidelberg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/codefy-gmbh/projektmanager-mwd-fur-softwareprojekte-im-infrastrukturbau-heidelberg-357178",
       "source": "arbeitnow"
     }
   ]
