@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T13:28:50.739216+00:00",
-  "total": 146,
+  "updated_at": "2026-12-31T13:43:46.232164+00:00",
+  "total": 137,
   "jobs": [
     {
       "id": "greenhouse-sumup-8909054002",
@@ -66,6 +66,123 @@
       "source": "greenhouse"
     },
     {
+      "id": "arbeitnow-senior-presales-and-solution-consultant-manufacturing-production-munich-168580",
+      "title": "Senior Presales and Solution Consultant - Manufacturing/Production",
+      "company": "celonis",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-presales-and-solution-consultant-manufacturing-production-munich-168580",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-supply-chain-manager-berlin-352986",
+      "title": "Senior Supply Chain Manager (m/w/d)",
+      "company": "Rosental Organics GmbH",
+      "city": "Berlin, Berlin, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/senior-supply-chain-manager-berlin-352986",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-ai-automation-operations-manager-berlin-105119",
+      "title": "Senior AI & Automation Operations Manager (m/w/d)",
+      "company": "Rosental Organics GmbH",
+      "city": "Berlin, Berlin, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/senior-ai-automation-operations-manager-berlin-105119",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-operations-manager-germany-170859",
+      "title": "(Senior) Operations Manager (m/f/x)",
+      "company": "Jobgether",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-operations-manager-germany-170859",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-strategy-operations-germany-munich-357600",
+      "title": "Strategy & Operations, Germany",
+      "company": "OpenAI",
+      "city": "Munich, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/openai/strategy-operations-germany-munich-357600",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-praktikum-strategy-und-ma-stuttgart-306128",
+      "title": "Praktikum Strategy und M&A (m/w/d)",
+      "company": "Flip GmbH",
+      "city": "Stuttgart & Remote",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/flip-gmbh/praktikum-strategy-und-ma-stuttgart-306128",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-internship-strategy-ma-stuttgart-351347",
+      "title": "Internship Strategy M&A (m/f/d)",
+      "company": "Flip GmbH",
+      "city": "Stuttgart & Remote",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/flip-gmbh/internship-strategy-ma-stuttgart-351347",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-project-lead-operations-manager-german-required-berlin-261912",
+      "title": "(Senior) Project Lead / Operations Manager (m/f/d) | German Required",
+      "company": "Yoummday",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-project-lead-operations-manager-german-required-berlin-261912",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-accountant-ai-native-steuerkanzlei-munich-70374",
+      "title": "Senior Accountant (w/m/d) - AI-native Steuerkanzlei",
+      "company": "Skalar",
+      "city": "München",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/skalar/senior-accountant-ai-native-steuerkanzlei-munich-70374",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-implementation-consultant-berlin-223444",
+      "title": "(Senior) Implementation Consultant (m/w/d)",
+      "company": "Cosuno",
+      "city": "Berlin (Hybrid)",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-implementation-consultant-berlin-223444",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-principal-consultant-sap-ibp-heidelberg-germany-90483",
+      "title": "Principal Consultant (f/m/d) SAP IBP",
+      "company": "Westernacher",
+      "city": "Heidelberg, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/westernacher/principal-consultant-sap-ibp-heidelberg-germany-90483",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-youtube-projektmanager-cologne-465364",
+      "title": "YouTube Projektmanager",
+      "company": "Mehlix GmbH",
+      "city": "Cologne",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/mehlix-gmbh/youtube-projektmanager-cologne-465364",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-traineeship-projektkoordination-investment-biodiversitat-frankfurt-am-main-100069",
+      "title": "Traineeship (w/d/m): Projektkoordination \"Investment Biodiversität\"",
+      "company": "Der Finanzoptimist",
+      "city": "Frankfurt am Main",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/der-finanzoptimist/traineeship-projektkoordination-investment-biodiversitat-frankfurt-am-main-100069",
+      "source": "arbeitnow"
+    },
+    {
       "id": "arbeitnow-financial-analyst-berlin-485874",
       "title": "Financial Analyst (d/w/m)",
       "company": "Taxfix",
@@ -126,6 +243,60 @@
       "city": "Germany",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/bjak/mobile-engineer-ai-finance-agent-germany-273480",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-applied-ai-engineer-ai-finance-agent-germany-419228",
+      "title": "Applied AI Engineer - AI Finance Agent",
+      "company": "Bjak",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/applied-ai-engineer-ai-finance-agent-germany-419228",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-procurement-account-executive-berlin-481657",
+      "title": "Procurement Account Executive",
+      "company": "Andercore",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/andercore/procurement-account-executive-berlin-481657",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-junior-procurement-trader-berlin-314670",
+      "title": "Junior Procurement Trader",
+      "company": "Andercore",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/andercore/junior-procurement-trader-berlin-314670",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-marketing-planning-operations-manager-hamburg-268765",
+      "title": "Marketing Planning & Operations Manager (m/w/d)",
+      "company": "CUJU",
+      "city": "Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cuju/marketing-planning-operations-manager-hamburg-268765",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-project-manager-munich-26378",
+      "title": "Project Manager (m/w/d)",
+      "company": "robominds GmbH",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/robominds-gmbh/project-manager-munich-26378",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-entry-level-business-development-representative-bdr-sales-development-germany-420773",
+      "title": "Entry-level: Business Development Representative (BDR) – Sales Development (w/m/d)",
+      "company": "Kubermatic",
+      "city": "Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/kubermatic/entry-level-business-development-representative-bdr-sales-development-germany-420773",
       "source": "arbeitnow"
     },
     {
@@ -480,150 +651,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-senior-consultant-sap-data-transformation-migration-heidelberg-416540",
-      "title": "Senior Consultant SAP Data Transformation & Migration (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-data-transformation-migration-heidelberg-416540",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-sap-gts-heidelberg-369097",
-      "title": "(Senior Consultant) SAP GTS (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-gts-heidelberg-369097",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909",
-      "title": "Senior Consultant SAP Analytics Cloud/ SAP Business Data Cloud (m/w/d) SAP BDC",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390",
-      "title": "(Senior) Consultant SAP Authorizations / Berechtigungen (m/w/d) in Voll- oder Teilzeit",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Freiburg im Breisgau, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-sap-basis-technology-heidelberg-390897",
-      "title": "Senior Consultant SAP Basis Technology (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-basis-technology-heidelberg-390897",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-manager-data-analytics-consulting-heidelberg-445654",
-      "title": "Manager (m/w/d) Data & Analytics Consulting",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-data-analytics-consulting-heidelberg-445654",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-change-management-heidelberg-5396",
-      "title": "(Senior) Consultant Change Management (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-change-management-heidelberg-5396",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-sap-treasury-risk-management-heidelberg-648",
-      "title": "(Senior) Consultant (m/w/d) SAP Treasury & Risk Management",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-treasury-risk-management-heidelberg-648",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587",
-      "title": "(Senior) Consultant SAP S/4HANA Public Cloud Finance (w/m/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777",
-      "title": "(Senior) Manager –  SAP S/4HANA Controlling (SAP CO) (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-sap-cloud-und-process-integration-heidelberg-464858",
-      "title": "Senior Consultant SAP Cloud und Process Integration (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-cloud-und-process-integration-heidelberg-464858",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585",
-      "title": "Senior Consultant / Architect SAP Business Technology Platform (SAP BTP) (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-salesforce-crm-senior-consultant-heidelberg-258140",
-      "title": "Salesforce CRM (Senior) Consultant (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/salesforce-crm-senior-consultant-heidelberg-258140",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-learning-consultant-strategie-transformation-change-heidelberg-90451",
-      "title": "Senior Learning Consultant – Strategie, Transformation & Change (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-learning-consultant-strategie-transformation-change-heidelberg-90451",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932",
-      "title": "(Senior) Consultant SAP EWM für Application Management Support (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-sap-bi-im-application-management-support-heidelberg-225840",
-      "title": "(Senior) Consultant SAP BI (m/w/d) im Application Management Support",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "city": "Heidelberg, Baden-Württemberg, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-bi-im-application-management-support-heidelberg-225840",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-senior-consultant-sap-security-heidelberg-410376",
       "title": "Senior Consultant SAP Security (m/w/d)",
       "company": "cbs Corporate Business Solutions GmbH",
@@ -648,6 +675,132 @@
       "city": "Heidelberg, Baden-Württemberg, Deutschland",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-business-consultant-supply-chain-planning-heidelberg-308757",
+      "title": "Senior Business Consultant Supply Chain Planning (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-business-consultant-supply-chain-planning-heidelberg-308757",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257",
+      "title": "(Senior) Consultant SAP PP/DS (m/w/d) Supply Chain Planning",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-business-process-management-supply-chain-management-heidelberg-164391",
+      "title": "(Senior) Consultant Business Process Management / Supply Chain Management (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-business-process-management-supply-chain-management-heidelberg-164391",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184",
+      "title": "Senior Consultant SAP DM (m/w/d) Digital Manufacturing",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450",
+      "title": "Senior Consultant SAP MM - S/4HANA Sourcing and Procurement (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-pp-s-4hana-manufacturing-heidelberg-450717",
+      "title": "Senior Consultant SAP PP - S/4HANA Manufacturing (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-s-4hana-manufacturing-heidelberg-450717",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-ppm-cpm-ps-heidelberg-126420",
+      "title": "Senior Consultant SAP PPM/CPM/PS (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ppm-cpm-ps-heidelberg-126420",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-plm-heidelberg-424458",
+      "title": "(Senior) Consultant SAP PLM (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-plm-heidelberg-424458",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-qm-heidelberg-374725",
+      "title": "Senior Consultant SAP QM (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-qm-heidelberg-374725",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-pp-ps-pm-im-application-management-support-heidelberg-473602",
+      "title": "(Senior) Consultant SAP PP/PS/PM im Application Management Support (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ps-pm-im-application-management-support-heidelberg-473602",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-le-mm-im-application-management-support-heidelberg-14737",
+      "title": "(Senior) Consultant SAP LE/MM im Application Management Support (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-le-mm-im-application-management-support-heidelberg-14737",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sap-system-performance-optimisation-heidelberg-53633",
+      "title": "(Senior) Consultant SAP System Performance Optimisation (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-system-performance-optimisation-heidelberg-53633",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-consultant-supply-chain-performance-improvement-heidelberg-454825",
+      "title": "Senior Consultant Supply Chain Performance Improvement (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-supply-chain-performance-improvement-heidelberg-454825",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-sap-hcm-payroll-consultant-all-genders-heidelberg-392016",
+      "title": "(Senior) SAP HCM Payroll Consultant (all genders)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "city": "Heidelberg, Baden-Württemberg, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-hcm-payroll-consultant-all-genders-heidelberg-392016",
       "source": "arbeitnow"
     },
     {
@@ -867,24 +1020,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-private-banking-berater-ulm-44769",
-      "title": "Private Banking Berater (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "city": "Ulm",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/private-banking-berater-ulm-44769",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-praktikant-in-investment-controlling-team-berlin-90447",
-      "title": "Praktikant/in (w/m/d) – Investment Controlling Team",
-      "company": "capiton",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/capiton/praktikant-in-investment-controlling-team-berlin-90447",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-senior-business-consultant-management-accounting-global-steering-heidelberg-440117",
       "title": "(Senior) Business Consultant (m/w/d) Management Accounting & Global Steering",
       "company": "cbs Corporate Business Solutions GmbH",
@@ -1020,237 +1155,21 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-senior-manager-reactivation-strategy-all-genders-berlin-berlin-460393",
-      "title": "Senior Manager Reactivation Strategy ( all genders)",
-      "company": "hellofresh",
-      "city": "Berlin, Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-manager-reactivation-strategy-all-genders-berlin-berlin-460393",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-director-of-engineering-supply-chain-technology-all-genders-berlin-berlin-216367",
-      "title": "Director of Engineering, Supply Chain Technology (all genders)",
-      "company": "hellofresh",
-      "city": "Berlin, Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-of-engineering-supply-chain-technology-all-genders-berlin-berlin-216367",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-founders-associate-finance-germany-17864",
-      "title": "Founders Associate Finance (m/w/d)",
-      "company": "Planeco",
-      "city": "Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/planeco/founders-associate-finance-germany-17864",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-principal-cyber-strategy-architecture-consultant-frankfurt-am-main-54164",
-      "title": "Principal Cyber Strategy & Architecture Consultant (m/w/d)",
-      "company": "NVISO",
-      "city": "Frankfurt am Main",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/nviso/principal-cyber-strategy-architecture-consultant-frankfurt-am-main-54164",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-project-manager-maritime-situational-awareness-msa-berlin-435621",
-      "title": "Project Manager - Maritime Situational Awareness (MSA) (d/f/m)",
-      "company": "Project Q",
-      "city": "Berlin-Mitte",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/project-q/project-manager-maritime-situational-awareness-msa-berlin-435621",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-commercial-manager-leverkusen-95133",
-      "title": "(Senior) Commercial Manager (m/w/d)",
-      "company": "CURRENTA GRUPPE",
-      "city": "Leverkusen, Nordrhein-Westfalen, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/currenta-gruppe/senior-commercial-manager-leverkusen-95133",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-business-development-working-student-german-speaking-berlin-36175",
-      "title": "Business Development Working Student (German-speaking)",
-      "company": "via",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/via/business-development-working-student-german-speaking-berlin-36175",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-solutions-consultant-value-engineering-berlin-60870",
-      "title": "Senior Solutions Consultant (Value Engineering) (m/w/d)",
-      "company": "SPREAD GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-solutions-consultant-value-engineering-berlin-60870",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-working-student-business-analyst-dusseldorf-north-rhine-westphalia-145815",
-      "title": "Working Student - Business Analyst (m/w/d)",
-      "company": "Teampicnic",
-      "city": "Düsseldorf, North Rhine-Westphalia",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/working-student-business-analyst-dusseldorf-north-rhine-westphalia-145815",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-supply-chain-analytics-business-lead-dusseldorf-north-rhine-westphalia-99345",
-      "title": "Supply Chain & Analytics Business Lead (m/w/d)",
-      "company": "Teampicnic",
-      "city": "Düsseldorf, North Rhine-Westphalia",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/supply-chain-analytics-business-lead-dusseldorf-north-rhine-westphalia-99345",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-supply-chain-analytics-business-lead-hamburg-hamburg-6415",
-      "title": "Supply Chain & Analytics Business Lead (m/w/d)",
-      "company": "Teampicnic",
-      "city": "Hamburg, Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/supply-chain-analytics-business-lead-hamburg-hamburg-6415",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-business-development-representative-munich-112669",
-      "title": "Business Development Representative",
-      "company": "Finto",
-      "city": "Finto HQ, Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/finto/business-development-representative-munich-112669",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-head-of-supply-chain-berlin-420717",
-      "title": "Head of Supply Chain (m/f/d)",
-      "company": "Yepoda",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/yepoda/head-of-supply-chain-berlin-420717",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-operations-strategy-working-student-compliance-berlin-472956",
-      "title": "Operations & Strategy Working Student - Compliance",
-      "company": "bunch",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/bunch/operations-strategy-working-student-compliance-berlin-472956",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-technical-project-manager-electronics-systems-gilching-217274",
-      "title": "(Senior) Technical Project Manager - Electronics Systems (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "city": "Gilching, Bayern, Germany",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-technical-project-manager-electronics-systems-gilching-217274",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-junior-projektmanager-berlin-302056",
-      "title": "Junior Projektmanager (m/w/d)",
-      "company": "KlickBoost GmbH",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/klickboost-gmbh/junior-projektmanager-berlin-302056",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-projektmanagerin-onboarding-integration-berlin-181363",
-      "title": "(Senior) Projektmanager:in Onboarding & Integration (m/w/d)",
-      "company": "Ralph",
-      "city": "Berlin HQ",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/ralph/senior-projektmanagerin-onboarding-integration-berlin-181363",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-394284",
-      "title": "Junior Consultant Digitalisierung – für Berufseinsteiger & Quereinsteiger (m/w/d)",
-      "company": "Digitalagentur1 GmbH",
-      "city": "Aichach, Bayern, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-394284",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-consultant-transportation-management-frankfurt-am-main-85343",
-      "title": "Senior Consultant (w/m/d) - Transportation Management",
-      "company": "Miebach Consulting GmbH",
-      "city": "Frankfurt am Main, Hessen, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/miebach-consulting-gmbh/senior-consultant-transportation-management-frankfurt-am-main-85343",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-praktikant-transformation-consulting-frankfurt-am-main-183221",
-      "title": "Praktikant Transformation Consulting (m/w/d)",
-      "company": "ConMendo GmbH",
-      "city": "Frankfurt am Main",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/conmendo-gmbh/praktikant-transformation-consulting-frankfurt-am-main-183221",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-it-service-project-manager-bonn-217198",
-      "title": "IT Service & Project Manager (m/w/d)",
-      "company": "H&G Hansen & Gieraths EDV Vertriebsgesellschaft mbH",
-      "city": "Bonn",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/hg-hansen-gieraths-edv-vertriebsgesellschaft-mbh/it-service-project-manager-bonn-217198",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-consultant-fur-enterprise-netzwerke-all-genders-dusseldorf-181072",
-      "title": "Consultant für Enterprise-Netzwerke (all genders)",
-      "company": "Accenture",
-      "city": "Düsseldorf",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/accenture/consultant-fur-enterprise-netzwerke-all-genders-dusseldorf-181072",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602",
-      "title": "Consultant Hybrid Cloud & Agentic AI (all genders)",
-      "company": "Accenture",
-      "city": "Frankfurt am Main",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/accenture/consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-associate-consultant-frankfurt-am-main-140655",
-      "title": "Associate Consultant (m/w/d)",
-      "company": "Oco Global GmbH",
-      "city": "Frankfurt am Main",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/oco-global-gmbh/associate-consultant-frankfurt-am-main-140655",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-werkstudent-procurement-mobility-augsburg-107270",
-      "title": "Werkstudent (m/w/d) Procurement & Mobility",
-      "company": "pd media",
-      "city": "Augsburg, Bayern, Deutschland",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/pd-media/werkstudent-procurement-mobility-augsburg-107270",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-product-manager-tee-rohwaren-internationale-einkauf-internationaler-vertrieb-munich-297850",
       "title": "Product Manager Tee (m/w/d) – Rohwaren Internationale Einkauf & internationaler Vertrieb",
       "company": "GFIC",
       "city": "Munich",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/gfic/product-manager-tee-rohwaren-internationale-einkauf-internationaler-vertrieb-munich-297850",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-head-of-finance-senior-manager-finance-special-projects-munich-281625",
+      "title": "Head of Finance/ Senior Manager Finance & Special Projects (m/w/d)",
+      "company": "CUJU",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/cuju/head-of-finance-senior-manager-finance-special-projects-munich-281625",
       "source": "arbeitnow"
     },
     {
