@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T14:16:57.040911+00:00",
-  "total": 160,
+  "updated_at": "2027-01-02T12:51:38.059835+00:00",
+  "total": 164,
   "jobs": [
     {
       "id": "greenhouse-sumup-8909054002",
@@ -64,6 +64,114 @@
       "language": "unknown",
       "url": "https://n26.com/en-eu/careers/positions/8184791?gh_jid=8184791",
       "source": "greenhouse"
+    },
+    {
+      "id": "arbeitnow-robotics-project-manager-stuttgart-399692",
+      "title": "Robotics Project Manager (m/f/d)",
+      "company": "Sereact GmbH",
+      "city": "Stuttgart Schockenriedstr. 17",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/robotics-project-manager-stuttgart-399692",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-project-manager-print-digital-hamburg-316091",
+      "title": "(Senior) Project Manager (m/w/d) / Print & Digital",
+      "company": "Wppproduction",
+      "city": "Hamburg",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/wppproduction/senior-project-manager-print-digital-hamburg-316091",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-business-development-representative-berlin-134758",
+      "title": "Business Development Representative",
+      "company": "Dandy",
+      "city": "Germany - Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/dandy/business-development-representative-berlin-134758",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-business-development-representative-vie-germany-munich-322580",
+      "title": "Business Development Representative — VIE  Germany",
+      "company": "Alta Ares",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/alta-ares/business-development-representative-vie-germany-munich-322580",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-business-development-specialist-munich-475560",
+      "title": "Senior Business Development Specialist",
+      "company": "Exotec",
+      "city": "Munich, Germany",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/exotec/senior-business-development-specialist-munich-475560",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-mission-operations-manager-munich-126942",
+      "title": "Mission Operations Manager",
+      "company": "Se3",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/se3/mission-operations-manager-munich-126942",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-senior-fund-accounting-reporting-manager-berlin-458524",
+      "title": "(Senior) Fund Accounting & Reporting Manager",
+      "company": "bunch",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/bunch/senior-fund-accounting-reporting-manager-berlin-458524",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-projektmanager-finanzwesen-sap-munich-161583",
+      "title": "Projektmanager Finanzwesen SAP (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektmanager-finanzwesen-sap-munich-161583",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-sap-hcm-consultant-munich-415650",
+      "title": "SAP HCM Consultant (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sap-hcm-consultant-munich-415650",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-controller-munich-431872",
+      "title": "Controller (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "city": "Munich",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/controller-munich-431872",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-private-banking-berater-ulm-7784",
+      "title": "Private Banking Berater (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "city": "Ulm",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/private-banking-berater-ulm-7784",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-234038",
+      "title": "Junior Consultant Digitalisierung – für Berufseinsteiger & Quereinsteiger (m/w/d)",
+      "company": "Digitalagentur1 GmbH",
+      "city": "Aichach, Bayern, Deutschland",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-234038",
+      "source": "arbeitnow"
     },
     {
       "id": "arbeitnow-new-venture-strategy-managerin-berlin-66066",
@@ -1281,87 +1389,6 @@
       "source": "arbeitnow"
     },
     {
-      "id": "arbeitnow-strategy-operations-germany-berlin-431310",
-      "title": "Strategy & Operations - (m/w/d) - Germany 🇩🇪",
-      "company": "Pennylane De",
-      "city": "Berlin Office",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/pennylane-de/strategy-operations-germany-berlin-431310",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-specialist-assurance-and-audit-coordination-berlin-berlin-276552",
-      "title": "Senior Specialist, Assurance and Audit Coordination",
-      "company": "bitpanda",
-      "city": "Berlin, Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/bitpanda/senior-specialist-assurance-and-audit-coordination-berlin-berlin-276552",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-senior-research-consultant-hamburg-hamburg-207308",
-      "title": "Senior Research Consultant (m/f/d)",
-      "company": "appinio",
-      "city": "Hamburg, Hamburg",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/appinio/senior-research-consultant-hamburg-hamburg-207308",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-people-operations-manager-stuttgart-germany-334100",
-      "title": "People Operations Manager (m/f/d) – Stuttgart, Germany",
-      "company": "Flip GmbH",
-      "city": "Stuttgart",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/flip-gmbh/people-operations-manager-stuttgart-germany-334100",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-projektmanager-finanzwesen-sap-munich-480740",
-      "title": "Projektmanager Finanzwesen SAP (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektmanager-finanzwesen-sap-munich-480740",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-sap-hcm-consultant-munich-322906",
-      "title": "SAP HCM Consultant (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sap-hcm-consultant-munich-322906",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-controller-munich-112853",
-      "title": "Controller (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "city": "Munich",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/controller-munich-112853",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-private-banking-berater-ulm-44769",
-      "title": "Private Banking Berater (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "city": "Ulm",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/private-banking-berater-ulm-44769",
-      "source": "arbeitnow"
-    },
-    {
-      "id": "arbeitnow-praktikant-in-investment-controlling-team-berlin-90447",
-      "title": "Praktikant/in (w/m/d) – Investment Controlling Team",
-      "company": "capiton",
-      "city": "Berlin",
-      "language": "unknown",
-      "url": "https://www.arbeitnow.com/jobs/companies/capiton/praktikant-in-investment-controlling-team-berlin-90447",
-      "source": "arbeitnow"
-    },
-    {
       "id": "arbeitnow-product-manager-tee-rohwaren-internationale-einkauf-internationaler-vertrieb-munich-297850",
       "title": "Product Manager Tee (m/w/d) – Rohwaren Internationale Einkauf & internationaler Vertrieb",
       "company": "GFIC",
@@ -1404,6 +1431,15 @@
       "city": "Munich",
       "language": "unknown",
       "url": "https://www.arbeitnow.com/jobs/companies/japan-management/sales-manager-business-development-munich-420626",
+      "source": "arbeitnow"
+    },
+    {
+      "id": "arbeitnow-investment-team-intern-ai-roll-up-berlin-2808",
+      "title": "Investment Team Intern (m/w/d) - AI Roll-up",
+      "company": "Actional",
+      "city": "Berlin",
+      "language": "unknown",
+      "url": "https://www.arbeitnow.com/jobs/companies/actional/investment-team-intern-ai-roll-up-berlin-2808",
       "source": "arbeitnow"
     },
     {
